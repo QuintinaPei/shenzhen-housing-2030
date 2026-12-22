@@ -5,19 +5,70 @@
 <style>
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:#f4f5f1;color:#122f38;font:16px/1.75 -apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft Yahei',sans-serif;font-variant-numeric:tabular-nums}a{color:#096960;text-underline-offset:4px}main,nav,footer{width:min(1080px,92%);margin:auto}nav,.row,.tabs{display:flex;align-items:center;gap:12px;flex-wrap:wrap}nav,.row{justify-content:space-between}nav{padding:20px 0;font-size:14px}nav b{font-size:18px}nav a{text-decoration:none}nav a:hover{text-decoration:underline}.hero{background:#0d353e;color:#f4faf8;border-radius:20px;padding:clamp(22px,4vw,48px);overflow:hidden;position:relative}.hero svg{position:absolute;right:0;bottom:0;width:52%;opacity:.43}.hero>*:not(svg){position:relative}.tag{font-size:12px;font-weight:650;letter-spacing:.13em;color:#087365}.hero .tag,.hero a,.hero strong{color:#a5ecd5}.hero p{max-width:600px;color:#d7e6e6}.hero a{font-size:14px}h1,h2,h3,p{margin:0 0 12px}h1{font-size:clamp(29px,4.6vw,54px);letter-spacing:-.04em;line-height:1.25;margin:15px 0}h2{font-size:clamp(22px,3.1vw,31px);line-height:1.4;margin:6px 0 15px}h3{font-size:18px}section{margin-top:44px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:16px 0}.pair{grid-template-columns:1fr 1fr}.panel{background:#fff;border:1px solid #dee5e0;border-radius:16px;padding:clamp(16px,2.3vw,26px);min-width:0}.metric{display:block;font-size:clamp(27px,3vw,36px);letter-spacing:-.03em;color:#086b60;line-height:1.55}.muted,small,footer,figcaption,summary{color:#50656a;font-size:14px}.down{color:#a64828}.tabs{gap:7px}button,select,input{font:inherit;color:inherit}button,select{background:white;border:1px solid #bfcfcc;padding:7px 15px;border-radius:24px;cursor:pointer;font-size:14px}button[aria-pressed=true],.primary{background:#0b695e;color:white;border-color:#0b695e}button:hover{box-shadow:0 0 0 2px #aad6c8}input[type=range]{width:100%;accent-color:#086b60;margin:12px 0 20px}input[type=number]{border:1px solid #bacbc8;border-radius:8px;width:100%;padding:8px;background:#fafbf9}output{font-weight:700;color:#096960}.scroll{overflow:auto}table{border-collapse:collapse;text-align:right;white-space:nowrap;width:100%;font-size:14px}td,th{padding:10px 12px;border-bottom:1px solid #e1e9e6}th{font-weight:500;color:#4b656a}td:first-child,th:first-child{text-align:left}summary{cursor:pointer;padding:12px 0;color:#00675d}details{margin-top:12px}#chart svg{width:100%;display:block}#chart{min-height:250px}.band{background:#e7f2ec;padding:16px 19px;border-radius:12px;margin:12px 0}.legend{display:inline-block;width:15px;height:3px;vertical-align:middle;margin:0 6px 0 10px}label{font-size:15px}.entry{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0}.entry label{display:block;min-width:0}.entry input{margin-top:6px}.links{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px}.panel p:last-child{margin-bottom:0}footer{border-top:1px solid #c3d0cc;margin-top:35px;padding:20px 0 45px}.num{font-size:26px;color:#086b60}#outcome{font-size:42px}#forecast{background:#edf6f0}#trackMsg{font-weight:600}li+li{margin-top:8px}ul{padding-left:20px} @media(max-width:740px){.grid{grid-template-columns:1fr}.entry{grid-template-columns:1fr 1fr}.hero svg{opacity:.15;width:90%}nav .tabs{gap:12px}section{margin-top:32px}.stats{grid-template-columns:repeat(3,1fr);gap:6px}.stats .panel{padding:11px 8px}.stats .metric{font-size:clamp(18px,5.2vw,26px)}.stats small{font-size:12px;display:block}.stats .unit{display:none}button{min-height:42px}nav{padding:14px 0}td,th{padding:8px}body{font-size:15px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head>
-<body><nav><b>深圳 · 住宅观察</b><div class="tabs"><a href="#areas">片区预测</a>　<a href="#district">分区涨跌</a>　<a href="#evidence">全市统计</a>　<a href="#drivers">人口与产业</a>　<a href="#model">预测</a>　<a href="#review">复盘</a>　<a href="#history">八城历史</a></div></nav>
+<body><nav><b>深圳 · 住宅观察</b><div class="tabs"><a href="#jobs">AI 与失业</a>　<a href="#risks">风险监测</a>　<a href="#ai">家庭购买力</a>　<a href="#areas">片区预测</a>　<a href="#district">分区涨跌</a>　<a href="#evidence">全市统计</a>　<a href="#drivers">人口与产业</a>　<a href="#model">预测</a>　<a href="#review">复盘</a>　<a href="#history">八城历史</a></div></nav>
 <main><header class="hero">
 <svg viewBox="0 0 520 265" fill="none" stroke="#8fd0bc" aria-hidden="true"><path d="M0 236H520M50 213H94V176H117V203H138V150L153 126L168 150V204H188V182H204V151L222 140V220H259L269 73L288 7L305 73L316 205H346V123L364 102L380 123V198H401V160H421V215H446V170L476 149V216H520M269 73L287 46L305 73M288 7L286 219M141 154H164M144 162H163M145 170H163M343 123H380M364 104V198"/><path stroke-width="2" d="M50 238Q192 195 278 226T540 208M72 259Q150 228 290 248T540 227"/></svg>
 <div class="tag">2026.12.22　 /　 预测留档　01</div>
 <h1>深圳二手房，<br>四年能涨 <strong>20%</strong> 吗？</h1>
-<p>我的判断是温和回升，基准情景累计上涨约 <strong>7.6%</strong>。人口持续增加，但购房需求还取决于收入、按揭负担，以及租赁和保障房能满足多少新增家庭。</p>
-<div class="links"><a href="#areas">查 81 个片区的预测 ↓</a><a href="#district">分区判断 ↓</a><a href="#model">什么条件能涨到 20%？↓</a></div></header>
+<p>纳入就业不确定性后，四年基准预测从 +7.6% 调至 <strong>+3.5%</strong>。若岗位大规模被替代且收入未能补回，深圳二手住宅指数可能转跌。</p>
+<div class="links"><a href="#jobs">就业冲击测算 ↓</a><a href="#areas">查 81 个片区的预测 ↓</a><a href="#district">分区判断 ↓</a><a href="#model">什么条件能涨到 20%？↓</a></div></header>
 <div class="grid stats">
 <div class="panel"><small>二手住宅同比</small><b class="metric">+0.4%</b><small>2026 年 11 月</small></div>
 <div class="panel"><small>过去四年涨跌</small><b class="metric down">−15.2%</b><small>2022.11 至 2026.11</small></div>
 <div class="panel"><small>涨回前高所需<span class="unit">幅度</span></small><b class="metric">+21.9%</b><small>对比 2021 年末</small></div>
 </div>
 <p class="muted">国家统计局深圳二手住宅销售价格指数。11 月环比 −0.3%，同比微涨与短期回落并存。前高指本页历年 12 月样本最高点。<a href="#sources">数据说明</a></p>
+<section id="jobs">
+<style>
+#jobs .panel,#risks .panel{margin:12px 0}
+#jobs .grid{gap:9px}
+#jobs .box{background:#e4efe7;border-radius:14px;padding:16px}
+#jobs .box:nth-child(2){background:#f6eadb}#jobs .box:nth-child(3){background:#f4e3de}
+#jobs .box b{display:block;font-size:32px;line-height:1.45}
+#jobs .box small{display:block}
+#jobs output{float:right}
+#jobs input[type=range]{margin-bottom:6px}
+#jobs label{display:block}
+#jobs .triple{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:16px}
+#risks .scroll{max-height:510px;border:1px solid #dbe4df;border-radius:10px;margin:10px 0}
+#risks th{position:sticky;top:0;background:#edf3ef;z-index:1}
+#risks td,#risks th{padding:8px 10px}
+#risks td:first-child{min-width:138px;max-width:200px;white-space:normal}
+#risks td:last-child{text-align:left;min-width:225px;max-width:285px;white-space:normal;font-size:13px}
+#risks td small{display:block;font-size:12px}
+#risks input[type=number]{width:100px;padding:5px;font-size:16px}
+#risks .empty{color:#94561d}
+#risks .riskrow{display:flex;align-items:center;flex-wrap:wrap;gap:9px}
+#areas #az-cards>div:nth-child(2){background:#f7eadc;color:#613512}
+#areas #az-cards>div:nth-child(2) small{color:#70411b}
+#areas #az-cards>div:first-child{background:#084e49;color:white}
+#areas #az-cards>div:first-child small{color:#dcf5ea}
+@media(max-width:620px){#jobs .grid{grid-template-columns:1fr}#jobs .box{padding:10px 14px}#jobs .box b{font-size:25px}#risks td,#risks th{padding:7px}#risks .panel{padding:12px}}
+</style>
+<div class="tag">2030 年预测修订　/　2026 年 12 月 22 日</div>
+<h2>如果 AI 大规模替代工作，房价能承受多大冲击？</h2>
+<p>深圳对工资收入的依赖度较高。失去工作会降低家庭的月供能力，仍有工作的人也可能因为担心失业而减少借贷。两种影响叠加，房价可能比人均收入更早转弱。</p>
+<div class="grid">
+<div class="box">修订基准<b>+3.5%</b><small>就业收入受损面 3% · 出价再降 2%</small></div>
+<div class="box">大规模替代<b>−4.3%</b><small>就业收入受损面 10% · 出价再降 5%</small></div>
+<div class="box">持续重压<b>−15.5%</b><small>就业收入受损面 20% · 出价再降 10%</small></div>
+</div>
+<p><b>原版为 +7.6%。</b> 上面是从 2026 年 11 月至 2030 年 11 月的全市累计名义变化。最新就业数据尚不足以确认大规模失业，基准只假设有限替代。三档均是判断性假设，未给情景分配概率。若换岗顺利且生产率提升带动工资普涨，原预测仍可能更接近实际。</p>
+<div class="links"><a href="#areas">比较全部 81 个片区 ↓</a><a href="?area=dafen#az-focus">布吉·大芬 ↓</a><a href="#risks">就业风险监测 ↓</a><a href="employment-forecast.csv" download>修订预测 CSV ↓</a></div>
+<details class="panel"><summary>调节就业冲击、收入补偿和借贷意愿</summary>
+<p>受损面指原本预计在 2030 年支付的工资总额中，受岗位取消、减工时或降薪波及的份额。与调查失业率分开计算。假设受影响部分可通过再就业、补贴及新增岗位净补回 25%，其余家庭收入来源不变。</p>
+<div class="tabs" id="jb-cases"><button>原版</button><button>修订基准</button><button>大规模替代</button><button>持续重压</button></div>
+<div class="triple" style="margin-top:13px">
+<label>受影响工资份额 <output id="jb-v0"></output><input type="range" id="jb-0" min="0" max="50" value="10"></label>
+<label>损失补回比例 <output id="jb-v1"></output><input type="range" id="jb-1" min="0" max="100" value="25"></label>
+<label>同等收入出价再降 <output id="jb-v2"></output><input type="range" id="jb-2" min="0" max="30" value="5"></label>
+</div>
+<label>对照片区　<select id="jb-place"></select></label><div id="jb-read" class="band" aria-live="polite"></div>
+<p>2024 年深圳人均工资性收入 69,005.68 元，占人均可支配收入 81,122.87 元的 85.06%。采用这个历史占比近似未来的收入结构。用工资份额衡量压力，可以体现同样数量岗位对应不同收入的差异。实际失业人数、转岗速度、税费和其他收入都可能改变结果。<a href="https://tjj.sz.gov.cn/attachment/1/1753/1753070/12647194.pdf#page=392">统计年鉴表 19-2</a></p>
+<p>收入折减率 = 85.06% × 受影响工资份额 ×（1 − 补回比例）。修订终值 = 原终值 ×（1 − 收入折减率）×（1 − 出价再降比例）。同等收入出价再降只反映收入之外的谨慎行为，不重复计算工资损失。冲击对四年终值只作用一次。</p>
+<p>全市原终值为 100 × 1.04⁴ × 0.92。片区原终值取各自的原预测。由于缺少片区买家职业结构，对所有片区采用相同的比例冲击，保留原有排序。表中涨跌保留一位小数，片区单价与复盘按这一位小数计算。滑块不修改任何留档，监测表也不会自动改写假设。</p>
+</details>
+</section>
 <section id="areas">
 <style>
 #areas .ap{margin:12px 0}
@@ -53,14 +104,14 @@
 </style>
 <div class="tag">片区预测　/　2026 年秋 → 2030 年秋</div>
 <h2>四年后，深圳各片区房价可能涨跌多少？</h2>
-<p>基准情景下，后海和西丽预计累计涨 17%，盐田港跌 9%。如果收入放缓、挂牌积压，即使是后海也可能跌 6%。下表可查 66 个有价格记录的商圈和 15 个单列片区。所有涨跌幅均为四年累计、未扣通胀。</p>
+<p>在 66 个有参考价的商圈中，修订基准预计 18 个涨超 5%。若大规模替代持续至 2030 年，跌超 5% 的将有 41 个。下表可查 66 个有价格记录的商圈和 15 个单列片区。所有涨跌幅均为四年累计、未扣通胀。</p>
 <div class="panel ap">
 <div class="quick" id="az-quick"></div>
 <div class="tools"><input type="search" id="az-search" placeholder="搜索片区，例如红山、前海" aria-label="搜索片区"><select id="az-dist" aria-label="所属区"><option value="">全部区域</option></select><select id="az-mode" aria-label="基准来源"><option value="">全部口径</option><option value="real">有公开价</option><option value="own">单列推演</option></select><select id="az-sort" aria-label="排序"><option value="mid">涨幅从高到低</option><option value="low">涨幅从低到高</option><option value="p">基准单价从高到低</option><option value="done">已复盘优先</option></select><button id="az-clear">重置筛选</button></div>
 <small id="az-count" aria-live="polite"></small>
 <div class="az-table" id="az-table" tabindex="0" aria-label="片区价格表"></div>
 <small>点片区名看下方的判断依据与复盘。单价为元/㎡。单列片区可能与商圈重叠，缺少独立公开价，表中只给百分比。数值均为情景假设。</small>
-<div class="links"><a href="areas.csv" download>下载 81 个片区的预测和基准数据 ↓</a><a href="#az-how">计算方法与来源</a></div>
+<div class="links"><a href="employment-forecast.csv" download>下载 81 个片区修订表 ↓</a><a href="areas.csv" download>原版数据 ↓</a><a href="#az-how">计算方法与来源</a></div>
 </div>
 <div id="az-focus" class="panel ap">
 <div class="row"><h3 id="az-title"></h3><a href="#areas">返回列表 ↑</a></div>
@@ -81,13 +132,107 @@
 <details class="panel" id="az-how"><summary>预测怎么计算？为什么同一个区涨跌不一样？</summary>
 <p><b>1　先设各区基准。</b> 综合下方分区的人口、收入、就业与供需判断，先主观设定四年涨幅。南山 +10%、福田 +9%、宝安和光明 +7%、罗湖、龙华和龙岗 +1%、坪山 0%、盐田 −6%。大鹏仅为商圈推演假定 −4%，深汕单列从 0% 起算，不改变原有区级留空判断。没有成交量权重，不能把商圈简单平均来推算全区。</p>
 <p><b>2　再看片区。</b> 根据岗位、通勤、供应竞争及规划兑现条件，逐个主观调整 −7 至 +7 个百分点。另取同区房天下商圈的秋季参考价同比中位数，将本商圈同比减去中位数、除以 2、取整，最多加减 2 个百分点。同比先保留一位小数。坂田及单列片区不作这项调整。每项分值可在片区卡片或 CSV 核对。</p>
-<p><b>3　换算市场情景。</b> 沿用<a href="#model">全市模型</a>最初三组收入年增速和房价收入比变化假设，承压为 2%、−20%，基准为 4%、−8%，走强为 5.5%、+3%。将片区基准价格乘以全市该情景终值与全市基准终值的比值，再将涨跌取整至 1 个百分点。单价按取整涨跌推算。修改全市滑块不会改写留档。三档用于压力测试，未做样本外验证，没有概率或置信区间含义。</p>
-<p><b>4　同口径复盘。</b> 2026 与 2030 年都取 9、10、11 月等权均价。65 个商圈用房天下二手房历史参考价，下载时这 65 个商圈各自三个月都显示相同值，可能存在更新滞后，不能推断成交价稳定。坂田单用安居客历史均价。不同平台、商圈边界与样本构成各异，不能和下方全区样本或全市指数互换。每条价格来源可在卡片点击，动态网页可能修订，2026 年底稿已随 CSV 留存。</p>
+<p><b>3　原版市场情景。</b> 沿用<a href="#model">全市模型</a>最初三组收入年增速和房价收入比变化假设，承压为 2%、−20%，基准为 4%、−8%，走强为 5.5%、+3%。将片区基准价格乘以全市该情景终值与全市基准终值的比值，再将涨跌取整至 1 个百分点。单价按取整涨跌推算。修改全市滑块不会改写留档。三档用于压力测试，未做样本外验证，没有概率或置信区间含义。</p>
+<p><b>修订版</b> 在原基准终值上分别乘以 0.96124、0.88939、0.78516（展示值已舍入），详见<a href="#jobs">就业冲击测算</a>。复盘以修订版为主，同时计算原版误差。</p><p><b>4　同口径复盘。</b> 2026 与 2030 年都取 9、10、11 月等权均价。65 个商圈用房天下二手房历史参考价，下载时这 65 个商圈各自三个月都显示相同值，可能存在更新滞后，不能推断成交价稳定。坂田单用安居客历史均价。不同平台、商圈边界与样本构成各异，不能和下方全区样本或全市指数互换。每条价格来源可在卡片点击，动态网页可能修订，2026 年底稿已随 CSV 留存。</p>
 <p>15 个单列片区只按指定假设推演，可自选固定小区、同类户型与同一来源，单独记录两个秋季价格。缺月、来源变更或边界变化时请暂停判定。公开样本总误差仅统计填齐的 66 个商圈中的有效记录。按实际涨跌减基准预测计算偏差，方向按四年超过 +5%、低于 −5% 和中间横盘三档判定。</p>
 <p class="muted">产业与片区依据见<a href="https://fgw.sz.gov.cn/zwgk/qt/tzgg/content/post_12851583.html">深圳“十五五”规划纲要，尤其专栏 12、22、27</a>、<a href="https://www.sz.gov.cn/zfgb/2025/gb1362/content/post_12008582.html">国土空间总体规划</a>、<a href="https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/mpost_12338452.html">坂田产业资料</a>及<a href="#evidence">年度统计与住宅供应</a>。规划存在延期和调整风险。预测为研究假设，不构成具体楼盘估值或买卖建议。</p>
 </details>
 </section>
 
+<section id="risks">
+<div class="tag">风险复盘　/　就业、收入与住房</div>
+<h2>就业压力有没有扩散到住房市场？</h2>
+<p>2026 年 11 月全国城镇调查失业率为 5.1%，与上月持平。剔除在校生的 16 至 24 岁、25 至 29 岁、30 至 59 岁失业率分别为 16.7%、7.4%、3.9%。青年压力较高，无法用这些全国数据推算深圳或某片区失业率。</p>
+<p>深圳九区中有八区秋季样本租金同比走低。要判断是否与就业有关，需同时观察招聘、工资、实缴人数和再就业周期，再排查新房入市、租赁供应及利率变化。</p>
+<div class="panel">
+<div class="riskrow"><label>复盘年份　<select id="rk-year"><option>2026</option><option>2027</option><option>2028</option><option>2029</option><option>2030</option></select></label><button id="rk-export">导出历年记录</button><a href="employment-data.csv" download>下载统计底稿 ↓</a></div>
+<p class="muted">基期列保留已核数字或标注缺口。按每行指定的月份或年度录入，同年有基期值的项目不用重复填。灰色说明可横向滚动查看。留空不计作零。</p>
+<div id="rk-body" class="scroll" tabindex="0" aria-label="就业风险跟踪表"></div>
+<p id="rk-status" class="muted" aria-live="polite"></p>
+<small>手动更新，记录只存在当前浏览器，导出后可跨设备查阅。监测项目不合成为失业概率。招聘平台只覆盖部分岗位，法拍清仓率受拍卖批次和折价幅度影响。暂缺的是深圳再就业时长、职工养老实际缴费人数和商业按揭提前还款率。</small>
+</div>
+</section>
+<section id="ai">
+<style>
+#ai{margin:28px auto;color:#12383c}
+#ai .panel{margin:12px 0}
+#ai .aipair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#ai .aibox{padding:18px;background:#e6f2ec;border-radius:14px}
+#ai .aibox:nth-child(2){background:#f3eee4}
+#ai .aibox b{display:block;font-size:clamp(24px,4vw,38px);line-height:1.45;color:#0c5751}
+#ai .aibox .loss{color:#a43f23}
+#ai .aibox small{display:block}
+#ai select{max-width:100%;padding:4px 8px}
+#ai th,#ai td{padding:9px}
+#ai table td:last-child{font-weight:bold}
+#ai .aiface{border-left:4px solid #137064;padding-left:16px;margin:16px 0}
+#ai label{display:block}
+#ai output{float:right}
+#ai input[type=range]{margin:5px 0 8px}
+#ai .aigroup{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0}
+#ai .aigroup button{padding:6px 12px}
+#ai .aiinputs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+#ai .aiinputs input{display:block;min-width:0;font-size:16px}
+#ai .aiinputs label{font-size:14px}
+#ai .ai-foot{font-size:14px}
+@media(max-width:640px){#ai .aipair{grid-template-columns:1fr;gap:9px}#ai .aibox{padding:12px}#ai .aiinputs{grid-template-columns:1fr 1fr}#ai .aigroup button{font-size:13px}}
+</style>
+<div class="tag">研究修订　/　2026.12.22　 ·　2026 — 2030</div>
+<h2>如果 AI 改变就业，深圳家庭还能买得起多少房？</h2>
+<p class="aiface"><b>最值得检验的是工资增长能否覆盖家庭对长期负债的顾虑。</b> 原预测假设人均可支配收入每年增长 4%，房价收入比四年下降 8%。在后一项不变时，收入年增速只要降至约 2.11%，原来预计的四年涨幅就会消失。</p>
+<p>企业可能减少初级岗位、压缩奖金，或把节省的成本转为利润。即使全市人均收入还在增长，准备买首套房的家庭也可能需要更长时间攒首付。另一方面，如果新岗位和生产率提升带来的收入能广泛分配，住房需求也可能增强。</p>
+<div class="panel">
+<h3>三组深圳数据，分别回答什么问题？</h3>
+<div class="scroll"><table><thead><tr><th>观测指标</th><th>较早一期</th><th>较新一期</th><th>变化</th></tr></thead><tbody>
+<tr><td>人均工资性收入占可支配收入</td><td>2022 年 84.1%</td><td>2024 年 85.1%</td><td>约 +1 个百分点</td></tr>
+<tr><td>城镇私营单位年平均工资</td><td>2024 年 95,217 元</td><td>2025 年 99,220 元</td><td>约 +4.2%</td></tr>
+<tr><td>城镇非私营单位年平均工资</td><td>2024 年 174,478 元</td><td>2025 年 191,367 元</td><td>约 +9.7%</td></tr>
+</tbody></table></div>
+<p class="ai-foot">第一行取住户调查。后两行是就业人员税前平均工资，变化按公布值相除，包含人员和行业结构变化，不能推算个人涨薪、失业率或购房家庭收入中位数。</p>
+<p>深圳人社部门披露，2026 年上半年人工智能、集成电路等新技术新产业领域合计新增近 1.5 万个岗位。没有相同口径的被替代人数、转岗后工资和就业空窗期，无法据此算出 AI 给深圳带来的净就业变化。</p>
+<small>资料来自<a href="https://tjj.sz.gov.cn/attachment/1/1753/1753070/12647194.pdf#page=392">深圳统计年鉴 2025 表 19-2</a>、<a href="https://tjj.sz.gov.cn/zwgk/zfxxgkml/tjsj/tjgb/content/post_12253352.html">2024 年工资公报</a>、<a href="https://www.sz.gov.cn/cn/xxgk/zfxxgj/tjsj/tjgb/content/mpost_12907800.html">2025 年工资公报</a>和<a href="https://hrss.sz.gov.cn/xxgk/qtxx/gzdt/content/post_12908620.html">深圳市人社局就业资料</a>。<a href="https://www.ilo.org/node/706776">国际劳工组织研究</a>衡量岗位任务受生成式 AI 影响的程度，不宜直接换算为深圳的裁员比例。</small>
+</div>
+<div class="panel">
+<h3>补充测算　·　直接调节收入和估值</h3>
+<p>此处独立从原版出发，结果不能与就业冲击重复叠加。先看收入增速减半的结果，再单独加上对借贷更谨慎的影响。所有参数都是假设，未估算 AI 造成的实际失业率。默认选项用于展示敏感性，不代表最可能的结果。</p>
+<div class="aigroup" id="ai-cases"><button>原预测</button><button>收入放缓</button><button>放缓且少借款</button><button>收入加快增长</button></div>
+<div class="aipair">
+<div><label for="ai-g">人均可支配收入年增速 <output id="ai-og"></output></label><input type="range" min="-3" max="9" step=".1" id="ai-g" value="2"></div>
+<div><label for="ai-r">房价收入比额外变化 <output id="ai-or"></output></label><input type="range" min="-15" max="10" step=".5" id="ai-r" value="0"></div>
+</div>
+<p class="muted">额外变化只计入同等收入下的出价变化。若工资损失已经反映在第一项，不再重复扣减。若原先的估值下调已包含全部谨慎情绪，第二项取零。</p>
+<div class="aipair" aria-live="polite">
+<div class="aibox">全市二手住宅指数<b id="ai-city"></b><small id="ai-ref"></small></div>
+<div class="aibox"><select id="ai-area" aria-label="选择要测算的片区"></select><b id="ai-local"></b><small id="ai-old"></small></div>
+</div>
+<div id="ai-msg" class="band"></div>
+<div id="ai-table" class="scroll"></div>
+<p class="muted">深圳全市按 11 月指数比较，片区沿用秋季口径。81 个片区均沿用同一相对变化做演示。没有片区职业结构和买家收入数据，不能据此重新排名。布吉·大芬原先为 +1% 的单列推演，缺独立的三个月均价。</p>
+<details><summary>计算方法与适用范围</summary>
+<p>全市终值倍数 = (1 + 收入年增速)⁴ × 0.92 × (1 + 额外变化)。原终值倍数为 1.04⁴ × 0.92。片区终值倍数 = (1 + 片区原涨跌幅) × 全市新终值倍数 ÷ 全市原终值倍数。各自减 1 得涨跌幅。额外变化 −5% 意味着四年房价收入比变为原来的 0.92 × 0.95，即累计下降 12.6%。</p>
+<p>结果为条件推演。收入也受出口、产业周期与人口结构影响，估值还受利率和住房供应影响。不能把推演与原预测的差额全部归因于 AI。压力测试不覆盖既有预测或复盘数据。</p>
+</details>
+</div>
+<div class="panel">
+<h3>家庭月供能否承受一段待业期？</h3>
+<p>以双收入家庭为例。假定一人暂时没有工资，另一人收入不变，月供保持不变。可改成自己的数字，输入只用于本页计算。</p>
+<div class="aiinputs">
+<label>家庭月到手收入（元）<input id="ai-pay" type="number" min="1" max="10000000" value="30000"></label>
+<label>月供（元）<input id="ai-loan" type="number" min="0" max="10000000" value="9000"></label>
+<label>暂停收入占比（%）<input id="ai-cut" type="number" min="0" max="100" value="50" step="any"></label>
+<label>待业月数（一年内）<input id="ai-months" type="number" min="1" max="12" value="6"></label>
+<label>其他必要月支出（元）<input id="ai-cost" type="number" min="0" max="10000000" value="10000"></label>
+</div>
+<div class="band" id="ai-budget" aria-live="polite"></div>
+<small>假定待业结束后收入恢复，未计补偿金、失业保险、储蓄收益或房贷调整。这个家庭示例独立于上方全市测算。</small>
+</div>
+<div class="panel">
+<h3>什么证据会改变判断？</h3>
+<p><b>观察购买力。</b> 每年比较人均可支配收入与原预测的 4% 增速。同步查工资性收入、初级岗位招聘薪资、再就业时间和中等收入家庭的收入变化。若平均数上涨而中位数走弱，优先复查首套房需求。</p>
+<p><b>观察居住需求。</b> 跟踪同类房源的长租租金、二手成交量和挂牌周期。对布吉·大芬，优先核对地铁站周边同小区、同面积段房源。若成交和租金同时走弱，原先的横盘预期就需要下调。</p>
+<p><b>保留两种解释。</b> 若收入增速连续两年接近或低于 2.1%，且租金与成交同步走弱，优先重估下行情景。若收入持续增长、招聘改善且租金回升，就重新核查复苏情景。两年只是复查提醒，四年房价持平所需的收入增速取决于实际房价收入比。</p>
+</div>
+</section>
 <section id="district">
 <style>
 #district .zones{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr));gap:10px;margin:16px 0}
@@ -120,8 +265,8 @@
 @media(max-width:650px){#district .zones{grid-template-columns:1fr 1fr}#district .zone{padding:11px}#district .zone strong{font-size:17px}#district .why{grid-template-columns:1fr;gap:9px}#district .rstat{grid-template-columns:1fr 1fr;gap:8px;padding:10px}#district .rstat b{font-size:18px}#district .d-flex label{font-size:13px}#district .d-flex input{font-size:15px;padding:6px 4px}#district .zone-link{min-height:40px}#district .zone small{font-size:12px}}
 </style>
 <div class="tag">分区判断　/　2026 年秋至 2030 年秋</div>
-<h2>深圳哪些区域更可能涨？</h2>
-<p>我更看好南山、福田。宝安和光明也有上涨机会，但要看新增住房消化速度。2026 年秋，九区样本售价同比全部下跌，只有光明租金上涨。未来四年偏涨的判断，前提是收入继续增长、住宅需求逐渐恢复。</p>
+<h2>原版分区判断与供需依据</h2>
+<p>以下为原版分区判断，保留用于复盘。<a href="#areas">修订版请查看 81 个片区</a>。原先更看好南山、福田。宝安和光明也有上涨机会，但要看新增住房消化速度。2026 年秋，九区样本售价同比全部下跌，只有光明租金上涨。未来四年偏涨的判断，前提是收入继续增长、住宅需求逐渐恢复。</p>
 <div class="zones">
 <div class="zone"><small>偏涨 · 四年超过 +5%</small><strong>南山、福田<br>宝安、光明</strong><small>前两区收入基础强，后两区更依赖供需改善。</small></div>
 <div class="zone"><small>横盘 · −5% 至 +5%</small><strong>罗湖、龙华<br>龙岗、坪山</strong><small>个别通勤便利的片区可能好于全区。</small></div>
@@ -298,7 +443,7 @@ window.addEventListener('resize',compare);drawCards();compare();events();
 <li><a href="https://jrj.sh.gov.cn/SCGK194/20261215/2e32f261ee514fc2b90323d259a3d889.html">央行 11 月金融统计</a>、<a href="https://jrjgj.suzhou.gov.cn/szdfjr/jrsx/202612/ab7b6f91f4c9447ca2857f633149631d.shtml">12 月 LPR</a>、<a href="https://news.szhome.com/394357.html">深圳 11 月房贷报道</a>、<a href="https://zjj.sz.gov.cn/ztfw/zfgjj/sjfb/sjtj/content/post_12712780.html">公积金年度报告</a>。3.05% 仅为参考报道设置的试算值。</li>
 <li>尚无统一连续的区级同质二手房成交指数、家庭收入中位数、实际跨区迁移、高薪岗位及企业净迁入序列。争议较大的青年来深、人才引进与净迁入分开看。各区结论由人口、产业、收入、租售、供应交叉判断，没有用少量样本拟合涨跌概率。全部资料为本次快照，后续手动复盘。</li></ul></details>
 </section>
-<section id="model"><div class="tag">04　四年情景推演</div><h2>2030 年 11 月，什么条件能支撑上涨 20%？</h2>
+<section id="model"><div class="tag">04　原版四年情景推演</div><h2>2030 年 11 月，什么条件能支撑上涨 20%？</h2>
 <p>将 2026 年 11 月二手住宅指数定为 100。先估算居民收入增速，再判断同等收入愿意、也能够支付的房价会怎样变化。人口和产业影响这两项假设，单独给每个新增人口定一个涨价系数会造成虚假精确。</p>
 <div class="grid pair"><div class="panel"><div class="tabs" id="scenarios"><button aria-pressed="false">承压</button><button aria-pressed="true">基准</button><button aria-pressed="false">走强</button></div><p id="assume" class="muted" style="margin-top:14px"></p>
 <label for="inc" class="row">人均可支配收入年增速 <output id="ig"></output></label><input type="range" min="-2" max="10" step=".5" value="4" id="inc">
@@ -310,7 +455,7 @@ window.addEventListener('resize',compare);drawCards();compare();events();
 <p>2030 年指数 = 100 × (1 + 收入年增速)⁴ × (1 + 房价相对收入四年变化)。这是情景恒等式，未对人口或规划的因果影响做回归估计。年度收入近似对应同期购买力。三档情景是可更改的假设，没有统计置信度含义。</p>
 <div id="windows" class="scroll"></div><small>2014 年起居民收入采用可比调查口径，共八个滚动窗口。窗口有重叠，表格用于判断假设的历史尺度，不代表预测命中率。</small></details></section>
 <section id="review"><div class="tag">05　2030 年见</div><h2>逐年核对深圳二手房表现</h2>
-<div class="panel"><h3>留档判断　四年温和上涨，累计涨幅低于 20%</h3><p>固定基准预测为 +7.6%，独立于上面的滑块。每年从国家统计局 11 月表 2 找到深圳二手住宅的同比指数，按原表输入。例如上涨 2% 填 102，下降 3% 填 97。</p>
+<div class="panel"><h3>留档判断　四年温和上涨，累计涨幅低于 20%</h3><p>原预测 +7.6%，就业风险修订版 +3.5%。录满四年后比较两版误差。每年从国家统计局 11 月表 2 找到深圳二手住宅的同比指数，按原表输入。例如上涨 2% 填 102，下降 3% 填 97。</p>
 <div class="entry" id="actual"></div><div class="band" id="trackMsg" aria-live="polite"></div>
 <details><summary>同步登记人口、收入、产业和住房供应</summary>
 <p class="muted">各项按数据所属年份填写，年底公报可能次年才发布。净迁入为扣除自然增长后的估算值，缺数据请留空。保障房按当年实际供应分配数填，未来五年累计与 20 万套（间）目标比较。</p><div class="scroll" id="notes"></div><p id="reviewNote"></p></details>
@@ -364,6 +509,7 @@ function processReview(save=false){
  let text=n?'截至 '+(2026+n)+' 年 11 月，累计 '+pct(price-100,2)+'。':'2026 年 11 月 = 100。';
  if(n===4)text+=(price>=120-1e-9?'已达到大涨门槛。':price>100+1e-9?'温和上涨，符合原判断。':'持平或下跌，原判断未实现。')+'与原预测相差 '+(price-107.62698752).toFixed(2)+' 个百分点。';
  else text+='从 2027 年起连续填入，剩余 '+(4-n)+' 年要达到 120，需年化 '+pct(100*((120/price)**(1/(4-n))-1),2)+'。';
+ if(n===4)text+='与修订基准相差 '+(price-103.45574996222793).toFixed(2)+' 个百分点。';
  if(fields.some(a=>!a.validity.valid))text+='请修正无效数据。';
  $('trackMsg').textContent=text;
  let summary=[];[2,3,4,5].forEach(i=>{let r=years.map(y=>[y,get(y,i)]).filter(a=>a[1]!==null);if(!r.length)return;let [y,x]=r.at(-1);summary.push(i===2?y+' 年估算净迁入 '+x+' 万人':i===3?y+' 年收入较 2025 年年化 '+pct(100*((x/84945)**(1/(y-2025))-1)):i===4?y+' 年战新占比相对目标 '+(x-45).toFixed(1)+' 个百分点':'已填 '+r.length+' 年保障房合计 '+r.reduce((s,a)=>s+a[1],0).toFixed(2)+' 万套（间），占目标 '+(r.reduce((s,a)=>s+a[1],0)*5).toFixed(1)+'%')});$('reviewNote').textContent=summary.join(' · ');
@@ -450,4 +596,4 @@ function showStats(i){
 }
 Array.from($('ev-switch').children).forEach((el,i)=>el.onclick=()=>showStats(i));showStats(0);focusArea(3);bars()
 })();
-</script><script src="areas.js?v=20261222b"></script></body></html>
+</script><script src="areas.js?v=20261222jobs"></script><script src="income.js?v=20261222"></script><script src="jobs.js?v=20261222jobs"></script></body></html>
