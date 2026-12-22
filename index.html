@@ -5,19 +5,89 @@
 <style>
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:#f4f5f1;color:#122f38;font:16px/1.75 -apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft Yahei',sans-serif;font-variant-numeric:tabular-nums}a{color:#096960;text-underline-offset:4px}main,nav,footer{width:min(1080px,92%);margin:auto}nav,.row,.tabs{display:flex;align-items:center;gap:12px;flex-wrap:wrap}nav,.row{justify-content:space-between}nav{padding:20px 0;font-size:14px}nav b{font-size:18px}nav a{text-decoration:none}nav a:hover{text-decoration:underline}.hero{background:#0d353e;color:#f4faf8;border-radius:20px;padding:clamp(22px,4vw,48px);overflow:hidden;position:relative}.hero svg{position:absolute;right:0;bottom:0;width:52%;opacity:.43}.hero>*:not(svg){position:relative}.tag{font-size:12px;font-weight:650;letter-spacing:.13em;color:#087365}.hero .tag,.hero a,.hero strong{color:#a5ecd5}.hero p{max-width:600px;color:#d7e6e6}.hero a{font-size:14px}h1,h2,h3,p{margin:0 0 12px}h1{font-size:clamp(29px,4.6vw,54px);letter-spacing:-.04em;line-height:1.25;margin:15px 0}h2{font-size:clamp(22px,3.1vw,31px);line-height:1.4;margin:6px 0 15px}h3{font-size:18px}section{margin-top:44px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:16px 0}.pair{grid-template-columns:1fr 1fr}.panel{background:#fff;border:1px solid #dee5e0;border-radius:16px;padding:clamp(16px,2.3vw,26px);min-width:0}.metric{display:block;font-size:clamp(27px,3vw,36px);letter-spacing:-.03em;color:#086b60;line-height:1.55}.muted,small,footer,figcaption,summary{color:#50656a;font-size:14px}.down{color:#a64828}.tabs{gap:7px}button,select,input{font:inherit;color:inherit}button,select{background:white;border:1px solid #bfcfcc;padding:7px 15px;border-radius:24px;cursor:pointer;font-size:14px}button[aria-pressed=true],.primary{background:#0b695e;color:white;border-color:#0b695e}button:hover{box-shadow:0 0 0 2px #aad6c8}input[type=range]{width:100%;accent-color:#086b60;margin:12px 0 20px}input[type=number]{border:1px solid #bacbc8;border-radius:8px;width:100%;padding:8px;background:#fafbf9}output{font-weight:700;color:#096960}.scroll{overflow:auto}table{border-collapse:collapse;text-align:right;white-space:nowrap;width:100%;font-size:14px}td,th{padding:10px 12px;border-bottom:1px solid #e1e9e6}th{font-weight:500;color:#4b656a}td:first-child,th:first-child{text-align:left}summary{cursor:pointer;padding:12px 0;color:#00675d}details{margin-top:12px}#chart svg{width:100%;display:block}#chart{min-height:250px}.band{background:#e7f2ec;padding:16px 19px;border-radius:12px;margin:12px 0}.legend{display:inline-block;width:15px;height:3px;vertical-align:middle;margin:0 6px 0 10px}label{font-size:15px}.entry{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0}.entry label{display:block;min-width:0}.entry input{margin-top:6px}.links{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px}.panel p:last-child{margin-bottom:0}footer{border-top:1px solid #c3d0cc;margin-top:35px;padding:20px 0 45px}.num{font-size:26px;color:#086b60}#outcome{font-size:42px}#forecast{background:#edf6f0}#trackMsg{font-weight:600}li+li{margin-top:8px}ul{padding-left:20px} @media(max-width:740px){.grid{grid-template-columns:1fr}.entry{grid-template-columns:1fr 1fr}.hero svg{opacity:.15;width:90%}nav .tabs{gap:12px}section{margin-top:32px}.stats{grid-template-columns:repeat(3,1fr);gap:6px}.stats .panel{padding:11px 8px}.stats .metric{font-size:clamp(18px,5.2vw,26px)}.stats small{font-size:12px;display:block}.stats .unit{display:none}button{min-height:42px}nav{padding:14px 0}td,th{padding:8px}body{font-size:15px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head>
-<body><nav><b>深圳 · 住宅观察</b><div class="tabs"><a href="#district">分区涨跌</a>　<a href="#evidence">全市统计</a>　<a href="#drivers">人口与产业</a>　<a href="#model">预测</a>　<a href="#review">复盘</a>　<a href="#history">八城历史</a></div></nav>
+<body><nav><b>深圳 · 住宅观察</b><div class="tabs"><a href="#areas">片区预测</a>　<a href="#district">分区涨跌</a>　<a href="#evidence">全市统计</a>　<a href="#drivers">人口与产业</a>　<a href="#model">预测</a>　<a href="#review">复盘</a>　<a href="#history">八城历史</a></div></nav>
 <main><header class="hero">
 <svg viewBox="0 0 520 265" fill="none" stroke="#8fd0bc" aria-hidden="true"><path d="M0 236H520M50 213H94V176H117V203H138V150L153 126L168 150V204H188V182H204V151L222 140V220H259L269 73L288 7L305 73L316 205H346V123L364 102L380 123V198H401V160H421V215H446V170L476 149V216H520M269 73L287 46L305 73M288 7L286 219M141 154H164M144 162H163M145 170H163M343 123H380M364 104V198"/><path stroke-width="2" d="M50 238Q192 195 278 226T540 208M72 259Q150 228 290 248T540 227"/></svg>
 <div class="tag">2026.12.22　 /　 预测留档　01</div>
 <h1>深圳二手房，<br>四年能涨 <strong>20%</strong> 吗？</h1>
 <p>我的判断是温和回升，基准情景累计上涨约 <strong>7.6%</strong>。人口持续增加，但购房需求还取决于收入、按揭负担，以及租赁和保障房能满足多少新增家庭。</p>
-<div class="links"><a href="#district">哪些区域可能涨？↓</a><a href="#model">什么条件能涨到 20%？↓</a></div></header>
+<div class="links"><a href="#areas">查 80 个片区的预测 ↓</a><a href="#district">分区判断 ↓</a><a href="#model">什么条件能涨到 20%？↓</a></div></header>
 <div class="grid stats">
 <div class="panel"><small>二手住宅同比</small><b class="metric">+0.4%</b><small>2026 年 11 月</small></div>
 <div class="panel"><small>过去四年涨跌</small><b class="metric down">−15.2%</b><small>2022.11 至 2026.11</small></div>
 <div class="panel"><small>涨回前高所需<span class="unit">幅度</span></small><b class="metric">+21.9%</b><small>对比 2021 年末</small></div>
 </div>
 <p class="muted">国家统计局深圳二手住宅销售价格指数。11 月环比 −0.3%，同比微涨与短期回落并存。前高指本页历年 12 月样本最高点。<a href="#sources">数据说明</a></p>
+<section id="areas">
+<style>
+#areas .ap{margin:12px 0}
+#areas .tools{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+#areas select,#areas input{min-width:0;max-width:100%;border-radius:10px;padding:8px 10px}
+#areas input[type=search]{flex:1;border:1px solid #bfcfcc;min-width:min(155px,100%);font-size:16px}
+#areas .az-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+#areas .az-cards>div{background:#f2f5f2;border-radius:12px;padding:13px}
+#areas .az-cards>div:nth-child(2){background:#104d49;color:white}
+#areas .az-cards>div:nth-child(2) small{color:#d7f8ed}
+#areas .az-cards b{display:block;font-size:clamp(21px,3vw,32px);line-height:1.35}
+#areas .az-cards span{display:block;font-size:14px}
+#areas .az-table{max-height:420px;overflow:auto;border:1px solid #dfe8e4;border-radius:10px;margin:10px 0}
+#areas th{position:sticky;top:0;background:#eff5f1;z-index:1}
+#areas td:first-child,#areas th:first-child{position:sticky;left:0;background:#fff}
+#areas th:first-child{z-index:2;background:#eff5f1}
+#areas tr.azpick td{background:#e2f3ec}
+#areas td,#areas th{padding:8px 10px}
+#areas .go{background:transparent;color:#08685d;padding:3px 0;font-weight:bold;border:0;border-radius:0;text-decoration:underline;text-underline-offset:3px}
+#areas .azpos{color:#096960}#areas .azneg{color:#af492a}
+#areas .rail4{display:inline-block;vertical-align:middle;width:72px;height:9px;margin-left:7px;position:relative;background:linear-gradient(90deg,#edf2ef 49%,#96aaa4 49%,#96aaa4 51%,#edf2ef 51%)}
+#areas .rail4 i{position:absolute;top:0;height:100%;border-radius:2px}
+#areas .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:10px 0}
+#areas .three label{font-size:14px}
+#areas .three input{display:block;font-size:16px}
+#areas .quick{display:flex;gap:7px;flex-wrap:wrap}
+#areas .quick button{padding:4px 12px}
+#areas .cell{font-size:13px;color:#516764}
+#areas #az-title{font-size:23px;margin:0}
+#areas #az-result{font-weight:600;display:block}
+#areas a{overflow-wrap:anywhere}
+@media(max-width:600px){#areas .rail4{display:none}#areas .az-cards>div{padding:10px 7px}#areas .az-cards span,#areas .az-cards small{font-size:12px}#areas .panel{padding:14px}#areas .tools input[type=search]{flex-basis:100%}#areas th,#areas td{padding:7px}#areas select{flex:1;padding:7px 4px}#areas .three input{padding:7px 3px}}
+</style>
+<div class="tag">片区预测　/　2026 年秋 → 2030 年秋</div>
+<h2>四年后，深圳各片区房价可能涨跌多少？</h2>
+<p>基准情景下，后海和西丽预计累计涨 17%，盐田港跌 9%。如果收入放缓、挂牌积压，即使是后海也可能跌 6%。下表可查 66 个有价格记录的商圈和 14 个单列片区。所有涨跌幅均为四年累计、未扣通胀。</p>
+<div class="panel ap">
+<div class="quick" id="az-quick"></div>
+<div class="tools"><input type="search" id="az-search" placeholder="搜索片区，例如红山、前海" aria-label="搜索片区"><select id="az-dist" aria-label="所属区"><option value="">全部区域</option></select><select id="az-mode" aria-label="基准来源"><option value="">全部口径</option><option value="real">有公开价</option><option value="own">单列推演</option></select><select id="az-sort" aria-label="排序"><option value="mid">涨幅从高到低</option><option value="low">涨幅从低到高</option><option value="p">基准单价从高到低</option><option value="done">已复盘优先</option></select><button id="az-clear">重置筛选</button></div>
+<small id="az-count" aria-live="polite"></small>
+<div class="az-table" id="az-table" tabindex="0" aria-label="片区价格表"></div>
+<small>点片区名看下方的判断依据与复盘。单价为元/㎡。单列片区可能与商圈重叠，缺少独立公开价，表中只给百分比。数值均为情景假设。</small>
+<div class="links"><a href="areas.csv" download>下载 80 个片区的预测和基准数据 ↓</a><a href="#az-how">计算方法与来源</a></div>
+</div>
+<div id="az-focus" class="panel ap">
+<div class="row"><h3 id="az-title"></h3><a href="#areas">返回列表 ↑</a></div>
+<div id="az-source" class="muted"></div>
+<div id="az-cards" class="az-cards"></div>
+<div id="az-why"></div>
+<div id="az-form">
+<details id="az-review"><summary>填入 2030 年单价，核对这个片区</summary>
+<p id="az-instruction" class="muted"></p>
+<div id="az-own"><label>自选样本与来源（本机备注）<input type="text" id="az-note" maxlength="120" placeholder="例如小区、户型、来源及范围" style="display:block;width:100%;border:1px solid #bacbc8"></label><div id="az-first" class="three"></div></div>
+<div class="three" id="az-last"></div>
+<output class="band" id="az-result" aria-live="polite"></output>
+<small id="az-save">记录只存在本浏览器。导出文件含自选样本备注，请勿填写个人信息。</small>
+</details>
+<div class="row" style="margin-top:10px"><span class="muted" id="az-score"></span><button id="az-export">导出全部复盘记录</button></div>
+</div>
+</div>
+<details class="panel" id="az-how"><summary>预测怎么计算？为什么同一个区涨跌不一样？</summary>
+<p><b>1　先设各区基准。</b> 综合下方分区的人口、收入、就业与供需判断，先主观设定四年涨幅。南山 +10%、福田 +9%、宝安和光明 +7%、罗湖、龙华和龙岗 +1%、坪山 0%、盐田 −6%。大鹏仅为商圈推演假定 −4%，深汕单列从 0% 起算，不改变原有区级留空判断。没有成交量权重，不能把商圈简单平均来推算全区。</p>
+<p><b>2　再看片区。</b> 根据岗位、通勤、供应竞争及规划兑现条件，逐个主观调整 −7 至 +7 个百分点。另取同区房天下商圈的秋季参考价同比中位数，将本商圈同比减去中位数、除以 2、取整，最多加减 2 个百分点。同比先保留一位小数。坂田及单列片区不作这项调整。每项分值可在片区卡片或 CSV 核对。</p>
+<p><b>3　换算市场情景。</b> 沿用<a href="#model">全市模型</a>最初三组收入年增速和房价收入比变化假设，承压为 2%、−20%，基准为 4%、−8%，走强为 5.5%、+3%。将片区基准价格乘以全市该情景终值与全市基准终值的比值，再将涨跌取整至 1 个百分点。单价按取整涨跌推算。修改全市滑块不会改写留档。三档用于压力测试，未做样本外验证，没有概率或置信区间含义。</p>
+<p><b>4　同口径复盘。</b> 2026 与 2030 年都取 9、10、11 月等权均价。65 个商圈用房天下二手房历史参考价，下载时这 65 个商圈各自三个月都显示相同值，可能存在更新滞后，不能推断成交价稳定。坂田单用安居客历史均价。不同平台、商圈边界与样本构成各异，不能和下方全区样本或全市指数互换。每条价格来源可在卡片点击，动态网页可能修订，2026 年底稿已随 CSV 留存。</p>
+<p>14 个单列片区只按指定假设推演，可自选固定小区、同类户型与同一来源，单独记录两个秋季价格。缺月、来源变更或边界变化时请暂停判定。公开样本总误差仅统计填齐的 66 个商圈中的有效记录。按实际涨跌减基准预测计算偏差，方向按四年超过 +5%、低于 −5% 和中间横盘三档判定。</p>
+<p class="muted">产业与片区依据见<a href="https://fgw.sz.gov.cn/zwgk/qt/tzgg/content/post_12851583.html">深圳“十五五”规划纲要，尤其专栏 12、22、27</a>、<a href="https://www.sz.gov.cn/zfgb/2025/gb1362/content/post_12008582.html">国土空间总体规划</a>、<a href="https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/mpost_12338452.html">坂田产业资料</a>及<a href="#evidence">年度统计与住宅供应</a>。规划存在延期和调整风险。预测为研究假设，不构成具体楼盘估值或买卖建议。</p>
+</details>
+</section>
+
 <section id="district">
 <style>
 #district .zones{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr));gap:10px;margin:16px 0}
@@ -61,7 +131,7 @@
 <p class="muted">以上是对区域平均售价的主观情景判断。用中国房价行情平台每年 9—11 月三个月的区级平均售价做算术平均，2030 年与 2026 年同季比较。±5% 是预先选定的横盘带。样本受房源结构影响，与全市国家统计局二手住宅指数分开复盘。偏涨区也可能有楼盘下跌。</p>
 <div class="panel" id="zone-focus">
 <div class="row"><label class="zone-choice">查看区域　<select id="zone-select" aria-label="查看区域"></select></label><b id="zone-call"></b></div>
-<div id="zone-copy" aria-live="polite"></div>
+<div id="zone-copy" aria-live="polite"></div><button id="az-loc" class="primary">查看本区各片区预测 ↑</button>
 <details><summary>查看该区历年人口、商品住宅销售和近期租售样本</summary>
 <div id="zone-past" class="scroll"></div><div class="muted" id="zone-months"></div></details>
 <details><summary>按三个月售价复盘这个区的预测</summary>
@@ -380,4 +450,4 @@ function showStats(i){
 }
 Array.from($('ev-switch').children).forEach((el,i)=>el.onclick=()=>showStats(i));showStats(0);focusArea(3);bars()
 })();
-</script></body></html>
+</script><script src="areas.js?v=20261222a"></script></body></html>
