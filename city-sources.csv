@@ -1,0 +1,25 @@
+﻿资料,来源链接
+纽约 FHFA,https://fred.stlouisfed.org/graph/fredgraph.csv?id=ATNHPIUS35614Q
+洛杉矶 FHFA,https://fred.stlouisfed.org/graph/fredgraph.csv?id=ATNHPIUS31084Q
+伦敦 E12000007,https://publicdata.landregistry.gov.uk/market-trend-data/house-price-index-data/Average-prices-2026-10.csv
+巴黎百年及法国物价 CGEDD,https://www.igedd.developpement-durable.gouv.fr/IMG/xls/valeur-immobilier-depuis-1800_cle0a1c56.xls
+巴黎旧公寓 INSEE 010567012,https://www.insee.fr/fr/statistiques/fichier/9149846/sl_IPLA.xlsx
+东京都 MLIT 原系列,https://www.mlit.go.jp/totikensangyo/content/001473668.xlsx
+香港 RVD 季度表,https://www.rvd.gov.hk/doc/en/statistics/his_data_4.xls
+北京、上海、深圳 二手住宅同比 2011年12月,https://www.stats.gov.cn/sj/zxfb/202303/t20230301_1919331.html
+北京、上海、深圳 二手住宅同比 2012年12月,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1898250.html
+北京、上海、深圳 二手住宅同比 2013年12月,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1898428.html
+北京、上海、深圳 二手住宅同比 2014年12月,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1898672.html
+北京、上海、深圳 二手住宅同比 2015年12月,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1899015.html
+北京、上海、深圳 二手住宅同比 2016年12月,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1899393.html
+北京、上海、深圳 二手住宅同比 2017年12月,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1899812.html
+北京、上海、深圳 二手住宅同比 2018年12月,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900198.html
+北京、上海、深圳 二手住宅同比 2019年12月,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900592.html
+北京、上海、深圳 二手住宅同比 2020年12月,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900962.html
+北京、上海、深圳 二手住宅同比 2021年12月,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901334.html
+北京、上海、深圳 二手住宅同比 2022年12月,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901707.html
+北京、上海、深圳 二手住宅同比 2023年12月,https://www.stats.gov.cn/sj/zxfb/202401/t20240117_1946600.html
+北京、上海、深圳 二手住宅同比 2024年12月,https://www.stats.gov.cn/sj/zxfb/202501/t20250117_1958323.html
+北京、上海、深圳 二手住宅同比 2025年12月,https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962319.html
+世界银行 CPI,https://api.worldbank.org/v2/country/all/indicator/FP.CPI.TOTL?downloadformat=csv
+美国 CPI-U,https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCNS
