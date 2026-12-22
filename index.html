@@ -5,19 +5,86 @@
 <style>
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:#f4f5f1;color:#122f38;font:16px/1.75 -apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft Yahei',sans-serif;font-variant-numeric:tabular-nums}a{color:#096960;text-underline-offset:4px}main,nav,footer{width:min(1080px,92%);margin:auto}nav,.row,.tabs{display:flex;align-items:center;gap:12px;flex-wrap:wrap}nav,.row{justify-content:space-between}nav{padding:20px 0;font-size:14px}nav b{font-size:18px}nav a{text-decoration:none}nav a:hover{text-decoration:underline}.hero{background:#0d353e;color:#f4faf8;border-radius:20px;padding:clamp(22px,4vw,48px);overflow:hidden;position:relative}.hero svg{position:absolute;right:0;bottom:0;width:52%;opacity:.43}.hero>*:not(svg){position:relative}.tag{font-size:12px;font-weight:650;letter-spacing:.13em;color:#087365}.hero .tag,.hero a,.hero strong{color:#a5ecd5}.hero p{max-width:600px;color:#d7e6e6}.hero a{font-size:14px}h1,h2,h3,p{margin:0 0 12px}h1{font-size:clamp(29px,4.6vw,54px);letter-spacing:-.04em;line-height:1.25;margin:15px 0}h2{font-size:clamp(22px,3.1vw,31px);line-height:1.4;margin:6px 0 15px}h3{font-size:18px}section{margin-top:44px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:16px 0}.pair{grid-template-columns:1fr 1fr}.panel{background:#fff;border:1px solid #dee5e0;border-radius:16px;padding:clamp(16px,2.3vw,26px);min-width:0}.metric{display:block;font-size:clamp(27px,3vw,36px);letter-spacing:-.03em;color:#086b60;line-height:1.55}.muted,small,footer,figcaption,summary{color:#50656a;font-size:14px}.down{color:#a64828}.tabs{gap:7px}button,select,input{font:inherit;color:inherit}button,select{background:white;border:1px solid #bfcfcc;padding:7px 15px;border-radius:24px;cursor:pointer;font-size:14px}button[aria-pressed=true],.primary{background:#0b695e;color:white;border-color:#0b695e}button:hover{box-shadow:0 0 0 2px #aad6c8}input[type=range]{width:100%;accent-color:#086b60;margin:12px 0 20px}input[type=number]{border:1px solid #bacbc8;border-radius:8px;width:100%;padding:8px;background:#fafbf9}output{font-weight:700;color:#096960}.scroll{overflow:auto}table{border-collapse:collapse;text-align:right;white-space:nowrap;width:100%;font-size:14px}td,th{padding:10px 12px;border-bottom:1px solid #e1e9e6}th{font-weight:500;color:#4b656a}td:first-child,th:first-child{text-align:left}summary{cursor:pointer;padding:12px 0;color:#00675d}details{margin-top:12px}#chart svg{width:100%;display:block}#chart{min-height:250px}.band{background:#e7f2ec;padding:16px 19px;border-radius:12px;margin:12px 0}.legend{display:inline-block;width:15px;height:3px;vertical-align:middle;margin:0 6px 0 10px}label{font-size:15px}.entry{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0}.entry label{display:block;min-width:0}.entry input{margin-top:6px}.links{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px}.panel p:last-child{margin-bottom:0}footer{border-top:1px solid #c3d0cc;margin-top:35px;padding:20px 0 45px}.num{font-size:26px;color:#086b60}#outcome{font-size:42px}#forecast{background:#edf6f0}#trackMsg{font-weight:600}li+li{margin-top:8px}ul{padding-left:20px} @media(max-width:740px){.grid{grid-template-columns:1fr}.entry{grid-template-columns:1fr 1fr}.hero svg{opacity:.15;width:90%}nav .tabs{gap:12px}section{margin-top:32px}.stats{grid-template-columns:repeat(3,1fr);gap:6px}.stats .panel{padding:11px 8px}.stats .metric{font-size:clamp(18px,5.2vw,26px)}.stats small{font-size:12px;display:block}.stats .unit{display:none}button{min-height:42px}nav{padding:14px 0}td,th{padding:8px}body{font-size:15px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head>
-<body><nav><b>深圳 · 住宅观察</b><div class="tabs"><a href="#drivers">人口与产业</a>　<a href="#model">预测</a>　<a href="#review">复盘</a>　<a href="#history">八城历史</a></div></nav>
+<body><nav><b>深圳 · 住宅观察</b><div class="tabs"><a href="#district">分区涨跌</a>　<a href="#evidence">全市统计</a>　<a href="#drivers">人口与产业</a>　<a href="#model">预测</a>　<a href="#review">复盘</a>　<a href="#history">八城历史</a></div></nav>
 <main><header class="hero">
 <svg viewBox="0 0 520 265" fill="none" stroke="#8fd0bc" aria-hidden="true"><path d="M0 236H520M50 213H94V176H117V203H138V150L153 126L168 150V204H188V182H204V151L222 140V220H259L269 73L288 7L305 73L316 205H346V123L364 102L380 123V198H401V160H421V215H446V170L476 149V216H520M269 73L287 46L305 73M288 7L286 219M141 154H164M144 162H163M145 170H163M343 123H380M364 104V198"/><path stroke-width="2" d="M50 238Q192 195 278 226T540 208M72 259Q150 228 290 248T540 227"/></svg>
 <div class="tag">2026.12.22　 /　 预测留档　01</div>
 <h1>深圳二手房，<br>四年能涨 <strong>20%</strong> 吗？</h1>
 <p>我的判断是温和回升，基准情景累计上涨约 <strong>7.6%</strong>。人口持续增加，但购房需求还取决于收入、按揭负担，以及租赁和保障房能满足多少新增家庭。</p>
-<a href="#model">看看什么条件下能涨到 20% ↓</a></header>
+<div class="links"><a href="#district">哪些区域可能涨？↓</a><a href="#model">什么条件能涨到 20%？↓</a></div></header>
 <div class="grid stats">
 <div class="panel"><small>二手住宅同比</small><b class="metric">+0.4%</b><small>2026 年 11 月</small></div>
 <div class="panel"><small>过去四年涨跌</small><b class="metric down">−15.2%</b><small>2022.11 至 2026.11</small></div>
 <div class="panel"><small>涨回前高所需<span class="unit">幅度</span></small><b class="metric">+21.9%</b><small>对比 2021 年末</small></div>
 </div>
 <p class="muted">国家统计局深圳二手住宅销售价格指数。11 月环比 −0.3%，同比微涨与短期回落并存。前高指本页历年 12 月样本最高点。<a href="#sources">数据说明</a></p>
+<section id="district">
+<style>
+#district .zones{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr));gap:10px;margin:16px 0}
+#district .zone{background:#fff;padding:16px;border-top:4px solid #087563;border-radius:8px}
+#district .zone strong{display:block;line-height:1.65;font-size:20px;margin:5px 0}
+#district .zone:nth-child(2){border-color:#7d938d}#district .zone:nth-child(3){border-color:#ba5a34}#district .zone:nth-child(4){border-color:#a9b5bf}
+#district .panel,#evidence .panel{margin-top:14px}
+#district select{max-width:100%}#district .row{gap:8px}
+#district .rstat{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));background:#f3f7f5;border-radius:10px;gap:14px;padding:16px;margin:14px 0}
+#district .rstat b{font-size:21px;display:block;color:#123f45}
+#district .why{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+#district .why p{margin-bottom:6px}
+#district .zone-choice{font-size:17px;font-weight:600}
+#district .zone-link{padding:4px 9px;min-height:30px;border:0;border-radius:5px;color:#066b5e;text-decoration:underline;text-underline-offset:4px}
+#district tr.active,#district tr.active button{background:#e6f3eb}
+#district .scroll,#evidence .scroll{margin:10px 0}
+#district th:first-child,#district td:first-child,#evidence th:first-child,#evidence td:first-child{position:sticky;left:0;background:#f6f9f7;z-index:1}
+#district td,#district th,#evidence td,#evidence th{padding:8px}
+#district .d-flex{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:8px 0}
+#district .d-flex label,#district .d-flex input{min-width:0;width:100%}#district .d-flex input{margin-top:4px}
+#district .barlist{display:grid;gap:8px;margin:14px 0}
+#district .barrow{display:grid;grid-template-columns:44px 1fr 64px;align-items:center;font-size:14px;gap:8px;text-align:right}
+#district .rail{height:12px;position:relative;background:linear-gradient(to right,transparent 49.8%,#809e94 49.8%,#809e94 50.2%,transparent 50.2%)}
+#district .rail i{position:absolute;top:1px;height:10px;display:block}
+#district .zonehint{font-weight:600;color:#096b60}
+#district .rr{color:#a34026}#district .gg{color:#056b54}
+#district small,#evidence small{line-height:1.65}
+#evidence .source-list{font-size:14px;margin:4px 0}
+#evidence .tabs{margin-bottom:10px}
+@media(max-width:650px){#district .zones{grid-template-columns:1fr 1fr}#district .zone{padding:11px}#district .zone strong{font-size:17px}#district .why{grid-template-columns:1fr;gap:9px}#district .rstat{grid-template-columns:1fr 1fr;gap:8px;padding:10px}#district .rstat b{font-size:18px}#district .d-flex label{font-size:13px}#district .d-flex input{font-size:15px;padding:6px 4px}#district .zone-link{min-height:40px}#district .zone small{font-size:12px}}
+</style>
+<div class="tag">分区判断　/　2026 年秋至 2030 年秋</div>
+<h2>深圳哪些区域更可能涨？</h2>
+<p>我更看好南山、福田。宝安和光明也有上涨机会，但要看新增住房消化速度。2026 年秋，九区样本售价同比全部下跌，只有光明租金上涨。未来四年偏涨的判断，前提是收入继续增长、住宅需求逐渐恢复。</p>
+<div class="zones">
+<div class="zone"><small>偏涨 · 四年超过 +5%</small><strong>南山、福田<br>宝安、光明</strong><small>前两区收入基础强，后两区更依赖供需改善。</small></div>
+<div class="zone"><small>横盘 · −5% 至 +5%</small><strong>罗湖、龙华<br>龙岗、坪山</strong><small>个别通勤便利的片区可能好于全区。</small></div>
+<div class="zone"><small>偏跌 · 四年低于 −5%</small><strong>盐田</strong><small>人口基数小，新增供应影响较大。判断把握较低。</small></div>
+<div class="zone"><small>暂不作方向预测</small><strong>大鹏新区<br>深汕特别合作区</strong><small>缺少同口径售价和租金，单列观察。</small></div>
+</div>
+<p class="muted">以上是对区域平均售价的主观情景判断。用中国房价行情平台每年 9—11 月三个月的区级平均售价做算术平均，2030 年与 2026 年同季比较。±5% 是预先选定的横盘带。样本受房源结构影响，与全市国家统计局二手住宅指数分开复盘。偏涨区也可能有楼盘下跌。</p>
+<div class="panel" id="zone-focus">
+<div class="row"><label class="zone-choice">查看区域　<select id="zone-select" aria-label="查看区域"></select></label><b id="zone-call"></b></div>
+<div id="zone-copy" aria-live="polite"></div>
+<details><summary>查看该区历年人口、商品住宅销售和近期租售样本</summary>
+<div id="zone-past" class="scroll"></div><div class="muted" id="zone-months"></div></details>
+<details><summary>按三个月售价复盘这个区的预测</summary>
+<p class="muted">到 2030 年填入同一平台的 9、10、11 月区级平均售价，单位为元/㎡。每个区独立保存，刷新后可继续。缺月或口径变化时先不判定。</p>
+<div id="zone-form"></div><div id="zone-result" aria-live="polite"></div>
+<div class="row"><small id="zone-info">此项记录仅存在当前浏览器中。</small><button id="zone-export">导出全部区域复盘</button></div>
+</details></div>
+<div class="panel">
+<div class="row"><h3>同一张表看需求、收入和供给</h3><label>表格排序　<select id="zone-sort"><option value="call">预测分组</option><option value="delta">人口增量</option><option value="salary">人均收入</option><option value="industry">战新增速</option><option value="sup">计划供应</option><option value="renty">租金同比</option><option value="pricey">售价同比</option></select></label></div>
+<p class="muted">点区名看依据。人口、收入和产业取 2025 年公报，人口增量按两年年末值相减。计划供应取 2026 年第四季度住建局公示，只计住宅。租售同比比较 2026 和 2025 年各自 9—11 月均值。</p>
+<div class="scroll" id="zone-table"></div>
+<small>战新指战略性新兴产业增加值，大鹏仅含规上。计划表未列住宅项目按 0 套列示，区内仍可能有存量房源。空缺标为“—”。区际通勤会削弱本区收入对房价的解释力。</small>
+<div class="row" style="margin-top:20px"><h3>九区市场变化</h3><select id="zone-bars" aria-label="选择市场指标"><option value="renty">租金同比</option><option value="pricey">售价同比</option><option value="yield">年化租金与售价之比</option></select></div>
+<div id="zone-lines" class="barlist"></div><p class="muted" id="zone-bar-note"></p>
+<p><b>为什么看好光明，对坪山更谨慎？</b> 2025 年坪山战略性新兴产业增加值增长 15.1%，快于光明的 8.8%。但在 2026 年秋的样本中，坪山月租金同比下降 6.3%，光明上涨 2.4%。产业扩张能否带来长期居住需求，还要看就业、工资和实际租金能否跟上。</p>
+<div class="links"><a href="districts.csv" download>各区年度统计 ↓</a><a href="district-market.csv" download>九区租售月度样本 ↓</a><a href="#evidence">全市统计及来源 ↓</a></div>
+</div>
+<div class="panel"><h3>同一套房，对家庭收入的要求有多高？</h3>
+<p class="muted">用上方选区的样本售价粗算。默认按 90 ㎡、两份当地人均可支配收入、30% 首付、30 年等额本息和年利率 3.05% 演示。可改为自己的假设。这里不判断银行审批、首付资格或实际贷款利率。</p>
+<div class="d-flex"><label>面积（㎡）<input id="dz-area" type="number" min="1" max="2000" value="90"></label><label>家庭年收入（万元）<input id="dz-inc" type="number" min=".01" step="any"></label><label>首付比例（%）<input id="dz-down" type="number" min="0" max="100" value="30" step="any"></label><label>贷款年利率（%）<input id="dz-rate" type="number" min="0" max="30" step="any" value="3.05"></label><label>贷款年限<input id="dz-years" type="number" min="1" max="40" value="30"></label><label>单价（元/㎡）<input id="dz-price" type="number" min="1" step="any"></label></div>
+<div id="dz-pay" class="band" aria-live="polite"></div>
+<small>切换区域会重填单价与家庭收入。房价收入比为总价除以家庭年收入。月供负担率按家庭年收入除以 12 计算。未计税费、装修和其他债务，输入的家庭信息不保存。</small></div>
+</section>
 <section><div class="tag">01A　深圳历史</div><h2>人口和收入在涨，房价却从高位回落</h2>
 <div class="panel"><div class="row"><div class="tabs" id="charts"><button aria-pressed="true">房价与收入</button><button aria-pressed="false">房价与人口</button><button aria-pressed="false">历年涨跌</button></div><small id="base"></small></div>
 <div id="chart"></div><div class="row"><div id="legend" class="muted"></div><label>查看 <select id="year" aria-label="历史年份"></select></label></div><div class="band" id="point" aria-live="polite"></div>
@@ -126,11 +193,11 @@ window.addEventListener('resize',compare);drawCards();compare();events();
 <!-- /cities --><section id="drivers"><div class="tag">02　人口流入</div><h2>新增常住人口中，有多少来自净迁入？</h2>
 <p>常住人口增量包括出生与死亡带来的自然增长。用年初、年末常住人口均值乘以出生率与死亡率之差，估算自然增长。余数近似反映净迁入，也包含抽样、口径调整和舍入误差。</p>
 <div class="panel"><div class="scroll"><table><thead><tr><th>年份</th><th>常住人口增量</th><th>自然增长率</th><th>估算自然增长</th><th>估算净迁入</th><th>户籍迁入</th></tr></thead>
-<tbody><tr><td>2023</td><td>+12.83 万</td><td>7.30‰</td><td>12.94 万</td><td>约 −0.11 万</td><td>27.16 万</td></tr><tr><td>2024</td><td>+19.94 万</td><td>8.50‰</td><td>15.21 万</td><td>约 +4.73 万</td><td>27.73 万</td></tr><tr><td>2025</td><td>+25.90 万</td><td>待核实</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div>
+<tbody><tr><td>2021</td><td>+4.78 万</td><td>9.60‰</td><td>16.95 万</td><td>约 −12.17 万</td><td>38.24 万</td></tr><tr><td>2022</td><td>−1.98 万</td><td>8.05‰</td><td>14.23 万</td><td>约 −16.21 万</td><td>22.09 万</td></tr><tr><td>2023</td><td>+12.83 万</td><td>7.30‰</td><td>12.94 万</td><td>约 −0.11 万</td><td>27.16 万</td></tr><tr><td>2024</td><td>+19.94 万</td><td>8.50‰</td><td>15.21 万</td><td>约 +4.73 万</td><td>27.73 万</td></tr><tr><td>2025</td><td>+25.90 万</td><td>待核实</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div>
 <p class="muted">单位为万人。户籍迁入是单向办理量，可能包括已在深圳生活的人。2023 年的估计接近零，不能据此断定人口外流。</p>
 <div class="band"><label class="row" for="natural">假设 2025 年自然增长率 <output id="naturalRate"></output></label><input id="natural" type="range" min="3" max="15" step=".1" value="8.5"><div id="migration" aria-live="polite"></div><small>默认沿用 2024 年自然增长率，仅作敏感性分析，不计入历史实绩。</small></div>
 <p>另一条线索来自求职流动。2025 年智联招聘跨城求职样本中，深圳流入占比约 3.9%，流出约 2.6%，净流入占比约 1.3%。这反映求职意向，不能换算成实际落户数或购房套数。</p></div></section>
-<section><div class="tag">03　产业与住房</div><h2>哪些产业能带来买得起房的家庭？</h2>
+<section><div class="tag">03A　产业与住房</div><h2>哪些产业能带来买得起房的家庭？</h2>
 <div class="grid"><article class="panel"><small>战略性新兴产业占 GDP 比重</small><b class="metric">43% → 45%</b><p>2025 年实绩与 2030 年目标。深圳计划到 2030 年将相关产业增加值提升至 2.3 万亿元以上。</p></article>
 <article class="panel"><small>2026 年前三季度</small><b class="metric">+11.6%</b><p>规上高技术制造业增加值同比增速。同期全市 GDP 增长 6.0%。接下来要看招聘人数、工资和家庭留深情况。</p></article>
 <article class="panel"><small>2026—2030 年保障房计划</small><b class="metric">20 万套（间）</b><p>五年供应分配目标，包含不同住房形式。部分家庭可以先租后买，不能按套数直接抵减商品住宅需求。</p></article></div>
@@ -142,6 +209,25 @@ window.addEventListener('resize',compare);drawCards();compare();events();
 <p class="muted">规划依据深圳“十五五”纲要。片区观察项是研究判断，不能据此推算小区涨幅。</p>
 <h3>交易和供应需要分开核对</h3>
 <p>2025 年新建商品住宅销售面积同比减少 18.5%。2026 年 11 月，新建商品住宅网签 2,667 套，同比增加 0.87%。第四季度计划入市商品住宅 5,880 套。时间范围、已售与计划供应各异，不能用这两个数字相除计算库存周期。</p></div></section>
+<section id="evidence"><div class="tag">03B　全市年度统计　/　2014 — 2025</div>
+<h2>收入、住房供给和成交量如何变化？</h2>
+<p>2021 到 2024 年，深圳人均可支配收入从 70,847 元增至 81,123 元，商品住宅新开工面积从 963.94 万㎡降至 514.69 万㎡，同期年末待售面积却从 136.11 万㎡增加到 373.66 万㎡。这说明减少新开工与消化剩余住房之间有时间差。2025 年新建商品住宅销售面积又比上年下降 18.5%。</p>
+<div class="panel"><div class="tabs" id="ev-switch"><button aria-pressed="true">住房供需</button><button aria-pressed="false">人口与就业</button><button aria-pressed="false">收入与产业</button><button aria-pressed="false">住户信贷</button></div>
+<div id="ev-text" class="muted"></div><div id="ev-grid" class="scroll"></div>
+<small>最后一列为同年 12 月的二手住宅同比，便于对照。空缺保留为“—”，各指标按资料实际覆盖年份展示。</small>
+<div class="links"><a href="sz-annual.csv" download>下载全市年度指标 ↓</a><a href="migration.csv" download>下载人口迁移估算 ↓</a></div></div>
+<div class="grid"><div class="panel"><small>二手房挂牌 · 2026 年 11 月</small><b class="metric">约 7.59 万套</b><p>克而瑞监测值，10 月约 8.04 万套。同期二手住宅网签 4,134 套，同比下降 7.6%。挂牌与住宅网签范围有差异，不能直接相除。</p></div>
+<div class="panel"><small>金融条件 · 2026 年 11 月</small><b class="metric">M2 +7.1%</b><p>全国广义货币同比增速。12 月 21 日五年期以上 LPR 为 3.5%。2025 年末深圳住房公积金个人住房贷款余额为 2,561.75 亿元，增长 8.31%。</p></div>
+<div class="panel"><small>住宅用地 · 2026 年 11 月</small><b class="metric">1 宗</b><p>克而瑞统计当月招拍挂宅地成交位于光明凤凰城，溢价约 49%。单宗土地成交不能代表全区二手房需求。</p></div></div>
+<details class="panel"><summary>统计原表、假设和未覆盖的数据</summary>
+<ul class="source-list">
+<li><a href="https://tjj.sz.gov.cn/attachment/1/1753/1753070/12647194.pdf">深圳统计年鉴 2025</a> 表 1-3、3-4、3-5、9-8、9-10、9-12、9-14、9-17、12-3、15-2。区级数据另核各区统计公报，具体链接随选区显示。龙岗和光明人口增量采用年末值差，与公报增量约差 0.01 万人。</li>
+<li>历年统计公报　<a href="https://www.sz.gov.cn/zfgb/2022/gb1248/content/post_9919026.html">2021</a>、<a href="https://www.sz.gov.cn/zfgb/2023/gb1295/content/post_10738517.html">2022</a>、<a href="https://tjj.sz.gov.cn/zwgk/zfxxgkml/tjsj/tjgb/content/post_11264245.html">2023</a>、<a href="https://tjj.sz.gov.cn/zwgk/zfxxgkml/tjsj/tjgb/content/post_12190509.html">2024</a>、<a href="https://www.sz.gov.cn/zfgb/2026/gb1416/content/post_12848555.html">2025</a>。战新产业为深圳本地规划口径，范围有调整。</li>
+<li><a href="https://zjj.sz.gov.cn/attachment/1/1754/1754108/13012253.pdf">深圳市住建局四季度计划</a> 截至 2026 年 10 月 8 日，按项目住宅列汇总共 5,880 套，剔除商务公寓、商业与办公。<a href="https://www.guandian.cn/article/20261030/620885.html">10 月去化报道</a> 的预售周期不含现房，按近三个月网签估计。另见<a href="https://www.haofangdp.com/fjdpsz/newslist/reviewconsultation?itemId=7538773423603512689">克而瑞 11 月市场报告</a>。</li>
+<li>中国房价行情平台市场样本　<a href="https://www.creprice.cn/report/sz/2025-09.html">2025.09</a>、<a href="https://www.creprice.cn/report/sz/2025-10.html">10</a>、<a href="https://www.creprice.cn/report/sz/2025-11.html">11</a>，<a href="https://www.creprice.cn/report/sz/2026-09.html">2026.09</a>、<a href="https://www.creprice.cn/report/sz/2026-10.html">10</a>、<a href="https://www.creprice.cn/report/sz/2026-11.html">11</a>。原表售价以万元展示并有舍入，按月等权计算，不能代表同一住宅的成交变化。各区租、售样本也不一定是同一批住房。</li>
+<li><a href="https://jrj.sh.gov.cn/SCGK194/20261215/2e32f261ee514fc2b90323d259a3d889.html">央行 11 月金融统计</a>、<a href="https://jrjgj.suzhou.gov.cn/szdfjr/jrsx/202612/ab7b6f91f4c9447ca2857f633149631d.shtml">12 月 LPR</a>、<a href="https://news.szhome.com/394357.html">深圳 11 月房贷报道</a>、<a href="https://zjj.sz.gov.cn/ztfw/zfgjj/sjfb/sjtj/content/post_12712780.html">公积金年度报告</a>。3.05% 仅为参考报道设置的试算值。</li>
+<li>尚无统一连续的区级同质二手房成交指数、家庭收入中位数、实际跨区迁移、高薪岗位及企业净迁入序列。争议较大的青年来深、人才引进与净迁入分开看。各区结论由人口、产业、收入、租售、供应交叉判断，没有用少量样本拟合涨跌概率。全部资料为本次快照，后续手动复盘。</li></ul></details>
+</section>
 <section id="model"><div class="tag">04　四年情景推演</div><h2>2030 年 11 月，什么条件能支撑上涨 20%？</h2>
 <p>将 2026 年 11 月二手住宅指数定为 100。先估算居民收入增速，再判断同等收入愿意、也能够支付的房价会怎样变化。人口和产业影响这两项假设，单独给每个新增人口定一个涨价系数会造成虚假精确。</p>
 <div class="grid pair"><div class="panel"><div class="tabs" id="scenarios"><button aria-pressed="false">承压</button><button aria-pressed="true">基准</button><button aria-pressed="false">走强</button></div><p id="assume" class="muted" style="margin-top:14px"></p>
@@ -163,7 +249,7 @@ window.addEventListener('resize',compare);drawCards();compare();events();
 <div class="panel"><div class="links"><a href="shenzhen.csv" download>深圳房价与原表链接 ↓</a><a href="fundamentals.csv" download>人口及收入年表 ↓</a><a href="global.html">打开全球八城复盘工具 ↗</a></div>
 <ul class="muted"><li><a href="https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202612/t20261215_1966077.html">国家统计局 2026 年 11 月住宅价格表</a>。历史年末值以 2010 年 12 月为 100，连乘每年 12 月同比指数。2022 和 2025 年 11 月由各年 12 月环比反推，再用 2026 年 11 月同比得到当期值。原始指数四舍五入会带来误差。最新月与年末序列分开列示。</li>
 <li><a href="https://tjj.sz.gov.cn/szstjjwzgkml/szstjjwzgkml/sjfb/tjnj/content/post_12647194.html">深圳统计年鉴 2025</a> 表 1-3、3-2 与<a href="https://www.sz.gov.cn/zfgb/2026/gb1416/content/post_12848555.html">深圳 2025 年统计公报</a>。收入自 2014 年起取城乡一体化口径。</li>
-<li>深圳市社会性别统计报告第 3 页，<a href="https://tjj.sz.gov.cn/attachment/1/1531/1531102/11931970.pdf#page=3">2023 年</a>常住人口出生率和死亡率为 8.46‰、1.16‰，<a href="https://www.sz.gov.cn/attachment/1/1666/1666958/12577344.pdf#page=3">2024 年</a>为 9.57‰、1.07‰。另参照<a href="https://finance.sina.com.cn/wm/2026-06-07/doc-iniapfme7000311.shtml">智联招聘等《中国城市人才吸引力排名 2026》</a>。</li>
+<li>深圳市社会性别统计报告第 3 页，<a href="https://www.sz.gov.cn/attachment/1/1224/1224057/10290698.pdf#page=3">2021 年</a>、<a href="https://www.sz.gov.cn/attachment/1/1400/1400279/11080923.pdf#page=3">2022 年</a>及后续报告。<a href="https://tjj.sz.gov.cn/attachment/1/1531/1531102/11931970.pdf#page=3">2023 年</a>常住人口出生率和死亡率为 8.46‰、1.16‰，<a href="https://www.sz.gov.cn/attachment/1/1666/1666958/12577344.pdf#page=3">2024 年</a>为 9.57‰、1.07‰。另参照<a href="https://finance.sina.com.cn/wm/2026-06-07/doc-iniapfme7000311.shtml">智联招聘等《中国城市人才吸引力排名 2026》</a>。</li>
 <li><a href="https://www.sz.gov.cn/zfgb/2026/gb1420/content/post_12894205.html">深圳“十五五”规划纲要</a>，<a href="https://tjj.sz.gov.cn/zwgk/zfxxgkml/tjsj/tjfx/content/post_13036775.html">2026 年前三季度经济运行</a>，<a href="https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_13094254.html">11 月楼市成交及计划供应</a>。规划与实际数据分别列示。</li></ul></div></section></main>
 <footer>研究快照 · 2026 年 12 月 22 日　｜　手动复盘，无实时行情。全市名义价格不含租金、税费、利息或杠杆，不代表个别楼盘表现。　<a href="https://github.com/QuintinaPei/shenzhen-housing-2030">GitHub 源码 ↗</a></footer>
 <script>
@@ -217,4 +303,81 @@ try{let arr=JSON.parse(localStorage.getItem(storeKey)||'[]');fields.forEach((a,i
 fields.forEach(a=>a.oninput=()=>processReview(true));processReview();
 $('clear').onclick=()=>{if(confirm('确定清空此浏览器内的深圳复盘数据？')){fields.forEach(a=>a.value='');processReview(true)}};
 $('save').onclick=()=>{if(fields.some(a=>!a.reportValidity()))return;const rows=[head,...years.map(y=>[y,...[1,2,3,4,5].map(i=>get(y,i)??'')])];let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF'+rows.map(r=>r.join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}));a.download='深圳复盘-2026至2030.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+</script><script>
+(()=>{
+const districts=[{"name":"福田","pop":[152.89,153.23,155.41,156.23,151.47,152.1,153.63,155.44],"delta":1.81,"gdp":8,"industry":6.2,"share":19.8,"salary":111967,"inc":4,"sup":607,"vol":[33.69,20.96,29.77,26.67,21.67,25.02,18.5],"url":"https://www.szft.gov.cn/xxgk/zwgk/tjxx/tjgb/content/post_12855845.html","price":93100.0,"pricey":-3.922,"priceseries":[92000,104000,94700,89900,94000,95400.0],"rent":109.1567,"renty":-4.427,"rentseries":[115.75,113.08,113.81,110.56,108.34,108.57],"yield":1.407},{"name":"罗湖","pop":[109.01,111.41,114.75,114.82,101.8,103.46,104.5,105.91],"delta":1.41,"gdp":4.2,"industry":3.7,"share":10.8,"salary":88523,"inc":4.1,"sup":0,"vol":[11.62,16.89,25.9,16.15,24.61,28.15,null],"url":"https://www.szlh.gov.cn/zwgk/tjxx/tjgb/content/post_12828591.html","price":52200.0,"pricey":-2.125,"priceseries":[53600,52500,53900,52700.0,52500,51400],"rent":81.1867,"renty":-3.819,"rentseries":[85.35,84.63,83.25,81.66,81.23,80.67],"yield":1.866},{"name":"盐田","pop":[21.82,21.55,21.43,21.54,21.15,21.24,21.69,22.02],"delta":0.33,"gdp":5,"industry":-1.2,"share":30.1,"salary":92297,"inc":4.8,"sup":402,"vol":[19.78,21.68,18.61,18.79,14.13,17.59,null],"url":"https://www.yantian.gov.cn/attachment/1/1722/1722008/12838402.pdf","price":45200,"pricey":-11.604,"priceseries":[56600,47200,49600,44600,44900,46100],"rent":58.65,"renty":-3.303,"rentseries":[61.24,60.88,59.84,59.96,56.93,59.06],"yield":1.557},{"name":"南山","pop":[170.76,173.7,180.42,181.41,181.0,181.86,184.44,186.97],"delta":2.53,"gdp":6.3,"industry":10.4,"share":60.4,"salary":112602,"inc":4.2,"sup":840,"vol":[86.02,79.78,92.25,81.1,92.31,98.84,81.68],"url":"https://www.szns.gov.cn/xxgk/qzfxxgkml/tjxx/tjgb/content/post_12932017.html","price":113666.6667,"pricey":-3.672,"priceseries":[122000,115000,117000,113000,111000,117000],"rent":110.62,"renty":-6.381,"rentseries":[124.93,118.13,111.42,112.18,110.16,109.52],"yield":1.168},{"name":"宝安","pop":[443.21,447.13,449.11,448.29,454.53,456.54,460.33,466.47],"delta":6.14,"gdp":2.6,"industry":5.9,"share":47.6,"salary":76664,"inc":4.1,"sup":2784,"vol":[134.95,144.06,117.78,75.54,117.5,138.15,null],"url":"https://www.baoan.gov.cn/tjj/zwfw/tjsj_137617/tjgb_137620/content/post_12921461.html","price":67666.6667,"pricey":-0.148,"priceseries":[68900,66200,68200,65100,67000,70900],"rent":61.91,"renty":-6.715,"rentseries":[69.54,65.94,63.62,60.37,62.9,62.46],"yield":1.098},{"name":"龙岗","pop":[366.06,384.53,399.9,401.53,407.36,409.81,413.39,418.45],"delta":5.06,"gdp":2.6,"industry":1.4,"share":41.6,"salary":71797,"inc":5.4,"sup":361,"vol":[155.89,200.96,115.6,88.28,107.21,118.68,100.83],"url":"https://www.lg.gov.cn/lgtjj/gkmlpt/content/12/12845/post_12845101.html","price":41133.3333,"pricey":-3.744,"priceseries":[43500,43600,41100,41500,41200,40700],"rent":49.1633,"renty":-7.663,"rentseries":[56.05,51.8,51.88,48.71,49.88,48.9],"yield":1.434},{"name":"龙华","pop":[234.65,242.71,254.32,253.51,249.0,251.84,254.46,258.48],"delta":4.02,"gdp":6.1,"industry":2.9,"share":45.8,"salary":80025,"inc":6.2,"sup":0,"vol":[84.03,112.99,71.13,79.36,89.68,111.25,84.54],"url":"https://www.szlhq.gov.cn/xxgk/tjsj/tjgb/content/post_12851433.html","price":56333.3333,"pricey":-16.543,"priceseries":[69000,71000,62500,59100,56300,53600],"rent":56.1533,"renty":-9.206,"rentseries":[64.7,61.82,59.02,53.88,57.15,57.43],"yield":1.196},{"name":"坪山","pop":[51.66,52.78,55.43,56.65,60.87,61.61,62.39,63.56],"delta":1.17,"gdp":10.5,"industry":15.1,"share":54.7,"salary":77207,"inc":4.6,"sup":540,"vol":[52.61,61.82,57.02,23.81,29.26,30.41,29.14],"url":"https://www.szpsq.gov.cn/pstjj/gkmlpt/content/12/12812/post_12812342.html","price":24633.3333,"pricey":-12.648,"priceseries":[28100,28100,28400,26200,23500,24200],"rent":36.6667,"renty":-6.327,"rentseries":[40.48,39.12,37.83,36.68,36.11,37.21],"yield":1.786},{"name":"光明","pop":[93.85,101.22,110.35,111.57,115.09,115.9,117.41,119.74],"delta":2.33,"gdp":6.5,"industry":8.8,"share":52.5,"salary":75093,"inc":5.4,"sup":346,"vol":[56.18,82.95,87.25,77.13,80.39,85.97,82.03],"url":"https://www.szgm.gov.cn/xxgk/tjj/xxgk/tjxx/tjgb/content/post_12890810.html","price":35833.3333,"pricey":-4.359,"priceseries":[37300,37100,38000,39500,33800,34200],"rent":40.74,"renty":2.43,"rentseries":[40.93,39.13,39.26,39.76,41.48,40.98],"yield":1.364},{"name":"大鹏新区","pop":[15.66,15.67,15.69,15.94,16.63,16.72,17.1,17.28],"delta":0.18,"gdp":4.3,"industry":-1.9,"share":30.1,"salary":60435,"inc":4.8,"sup":0,"vol":[3.66,10.17,8.0,3.15,7.57,2.87,null],"url":"https://www.dpxq.gov.cn/gkmlpt/content/12/12805/post_12805874.html"},{"name":"深汕特别合作区","pop":[6.55,6.47,6.57,6.68,7.28,7.93,9.61,10.53],"delta":0.92,"gdp":10.3,"industry":26.3,"share":70.7,"salary":null,"inc":null,"sup":0,"vol":[20.06,20.26,19.98,15.04,18.19,9.55,6.86],"url":"https://www.szss.gov.cn/sstbhzq/ssw/xxgk/tjxx/tjgb/content/post_12875462.html"}],annual=[[2014,1317.86,60.69,1009.6,40948,null,640.07,163689.0,null,null,549.5,269.26,474.81,191.95,4.85,null,null,null,1.8],[2015,1408.05,90.19,1083.35,44633,9.0,732.39,173764.0,null,null,777.32,202.37,747.83,231.66,3.72,null,null,null,42.6],[2016,1495.35,87.3,1141.42,48695,9.1,842.97,176040.0,null,null,472.09,280.64,660.08,140.17,2.55,null,null,null,19.3],[2017,1587.31,91.96,1207.79,52938,8.7,976.94,196398.0,null,null,446.31,183.79,520.97,147.2,3.39,null,null,null,1.5],[2018,1666.12,78.81,1214.49,57544,8.7,1163.54,298412.0,null,null,801.98,124.91,572.99,158.3,3.32,null,null,null,4.8],[2019,1710.4,44.28,1230.29,62522,8.7,1328.28,306467.0,null,null,772.83,303.76,658.48,224.42,4.09,null,null,null,7.8],[2020,1763.38,52.98,1239.61,64878,3.8,1510.81,345780.0,null,null,983.1,341.0,772.53,151.59,2.35,19031.88,25507.05,134.0,14.1],[2021,1768.16,4.78,1245.42,70847,9.2,1682.15,339816.0,6.7,39.6,963.94,377.45,643.28,136.11,2.54,20834.08,28228.16,135.5,0.6],[2022,1766.18,-1.98,1193.41,72718,2.6,1880.49,364040.0,7,41.1,871.21,390.25,505.02,170.08,4.04,24928.72,29035.57,116.5,-3.7],[2023,1779.01,12.83,1228.9,76910,5.8,2236.61,461480.0,8.8,41.9,692.2,535.1,602.53,306.3,6.1,27668.14,31547.95,114.0,-3.1],[2024,1798.95,19.94,1230.03,81123,5.5,2453.07,473880.0,10.5,42.3,514.69,510.6,666.49,373.66,6.73,31134.42,32263.84,103.6,-8.0],[2025,1824.85,25.9,null,84945,4.7,null,null,7.2,43,null,null,543.51,null,null,null,null,null,-5.4]];
+const forecasts=[
+[0,'福田中心、香蜜湖','2025 年人均收入约 11.2 万元，金融与专业服务岗位支撑改善需求。2026 年 11 月二手住宅成交 717 套。','预售住宅按近三个月成交测算需约 22.9 个月消化，样本受月成交量小影响。租金也在下降。','若新房积压持续、金融就业转弱，降为横盘。'],
+[1,'笋岗、蔡屋围','2025 年人口增加 1.41 万，居民收入高于全市。11 月二手住宅成交 600 套，交通便利的更新项目仍有需求。','战略性新兴产业占比仅 10.8%，老旧住房与更新项目的产品差异大。','若租金和旧房成交同步回升，再上调。'],
+[2,'沙头角、盐田港','2025 年人口只增加约 3,300 人，战略性新兴产业增加值下降 1.2%。四季度计划住宅 402 套，售价和租金也走弱。','居民人均收入高于全市，海景改善需求或港口就业可支撑局部价格。小市场对成交结构敏感。','若新增供应顺利消化、租金同比转正，改看横盘。'],
+[0,'粤海、后海、西丽','人均收入居十区首位，战略性新兴产业增长 10.4%。10 月报道的预售住宅去化周期约 3.1 个月，科技服务业对优质通勤住房形成支撑。','房价基数高，租金回落。2025 年商品住宅销售面积下降 17.4%，四季度新项目也会分流旧房买家。','若科技岗位收缩，且租金和成交连续走弱，下调判断。'],
+[0,'新安、西乡、宝安中心','常住人口增加 6.14 万人，增量全市居首。三个月样本售价接近上年，前海周边通勤需求可能支持回升。','全区 GDP 仅增长 2.6%，四季度计划住宅占全市约 47%，航城、福永等新增供应集中，租金也偏弱。','若供应扩张后租金继续下行，改看横盘。'],
+[1,'坂田、大运、龙城','人口增量约 5.06 万，2026 年 11 月二手住宅成交 1,011 套，刚需市场有流动性。','战略性新兴产业增速 1.4%，租金偏弱。各片区通勤条件和可替代房源差异大，成交多不必然涨价。','若坂田、大运等就业和租金同步转强，再上调。'],
+[1,'红山、民治、深圳北站周边','人均收入增长 6.2%，常住人口增加 4.02 万。通勤便利的房源有修复条件。','2025 年住宅销售面积下跌 24%，10 月报道二手挂牌消化超过 20 个月，租售样本同比均下滑。','若挂牌消化加快且租金企稳，上调。若二者继续恶化，转为偏跌。'],
+[1,'坪山中心、石井','GDP 增长 10.5%，战略性新兴产业增长 15.1%，制造业扩张有利于就业。','人均收入增速只有 4.6%，租售样本均下行。新增岗位先带动租房，四季度石井计划入市 540 套住宅。','若产业增速带动工资、租金和自住成交持续上行，改看偏涨。'],
+[0,'光明科学城、凤凰城','常住人口增长约 2%，战略性新兴产业增长 8.8%。九区中仅光明的样本租金同比上升，支持对留居需求的判断。','样本售价仍在回落，科研人才住房和新盘会分流部分需求，单宗高溢价拿地的证据有限。','若租金转跌或新房消化转慢，改看横盘。'],
+[3,'葵涌、大鹏、南澳','新增常住人口约 1,800 人。10 月报道二手房去化周期约 13.6 个月，但市场体量较小。','缺同口径区级租售样本，旅游和长期居住需求难分，规上战新数据口径也有差别。','需先补足多月成交、长期租约与同类小区样本。'],
+[3,'鹅埠、小漠','战新产业和人口增速较快，基数很小。汽车产业链投产是潜在需求来源。','2025 年住宅销售面积下降 28.2%，低成交使预售去化月数异常大。与深圳本地通勤市场有距离。','先确认就业人员在当地成家、购房，以及连续成交能否消化库存。']
+];
+const $=id=>document.getElementById(id),num=(v,n=2)=>v==null?'—':v.toFixed(n),pct=v=>v==null?'—':(v>0?'+':'')+v.toFixed(1)+'%',values=['偏涨','横盘','偏跌','暂不判断'],labels=['四年累计超过 +5%','−5% 至 +5%','四年累计低于 −5%','缺可比价格'];
+function grid(id,cols,rows){$(id).innerHTML='<table><thead><tr>'+cols.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map((r,i)=>'<tr>'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table>'}
+let selected=3;
+districts.forEach((d,i)=>{d.i=i;d.call=forecasts[i][0]});
+const ordering=[3,0,4,8,1,6,5,7,2,9,10];
+$('zone-select').innerHTML=ordering.map(i=>'<option value="'+i+'">'+districts[i].name+'</option>').join('');
+function drawTable(){
+ let key=$('zone-sort').value,ds=ordering.map(i=>districts[i]);if(key!=='call')ds.sort((a,b)=>(b[key]??-Infinity)-(a[key]??-Infinity));
+ grid('zone-table',['区域','判断','人口增量/万','人均收入/元','收入同比','战新增速','住宅计划/套','售价同比','租金同比'],ds.map(d=>['<button class="zone-link" data-pick="'+d.i+'">'+d.name+'</button>',values[d.call],num(d.delta),d.salary?.toLocaleString()??'—',pct(d.inc),pct(d.industry),d.sup,pct(d.pricey),pct(d.renty)]));
+ $('zone-table').querySelector('[data-pick="'+selected+'"]').closest('tr').classList.add('active')
+}
+function bars(){
+ let k=$('zone-bars').value,r=districts.slice(0,9).sort((a,b)=>b[k]-a[k]),max=Math.max(...r.map(d=>Math.abs(d[k])));
+ $('zone-lines').innerHTML=r.map(d=>{let v=d[k],w=Math.abs(v)*50/max;return '<div class="barrow"><span>'+d.name+'</span><span class="rail"><i style="left:'+(v<0?50-w:50)+'%;width:'+w+'%;background:'+(v<0?'#ba5934':'#087466')+'"></i></span><b class="'+(v<0?'rr':'gg')+'">'+(k==='yield'?num(v)+'%':pct(v))+'</b></div>'}).join('');
+ $('zone-bar-note').textContent=k==='yield'?'2026 年秋的平均月租金 × 12 ÷ 平均售价。未扣空置和持有成本，不能视为单套住房的回报率。':'横线中点为零，左侧下跌，右侧上涨。对比两个年份的 9—11 月，样本价格会随房源结构变化。'
+}
+function pay(){
+ let a=['area','inc','down','rate','years','price'].map(v=>$('dz-'+v));
+ if(a.some(v=>v.value===''||!v.validity.valid)){$('dz-pay').textContent='请填写有效的面积、收入、贷款条件和单价。';return}
+ let [size,income,down,rate,years,unit]=a.map(v=>v.valueAsNumber),sum=size*unit,P=sum*(1-down/100),r=rate/1200,m=years*12,cost=r===0?P/m:P*r/(1-(1+r)**(-m));
+ $('dz-pay').textContent=districts[selected].name+' · 估算总价 '+num(sum/10000,1)+' 万元，约为家庭年收入的 '+num(sum/10000/income,1)+' 倍。月供 '+Math.round(cost).toLocaleString()+' 元，约占家庭月收入 '+num(cost*12/income/100,1)+'%。'
+}
+document.querySelectorAll('#district .d-flex input').forEach(el=>el.oninput=pay);
+const storageKey='shenzhen.district.review.v1';let saved={};try{saved=JSON.parse(localStorage.getItem(storageKey)||'{}')||{}}catch{}
+function result(i){
+ const xs=saved[i];if(!xs||xs.length!==3||!xs.every(v=>Number.isFinite(v)&&v>0)||!districts[i].price)return null;
+ const change=xs.reduce((x,y)=>x+y,0)/districts[i].priceseries.slice(3).reduce((x,y)=>x+y,0)-1,cat=change>.0500000001?0:change<-.0500000001?2:1;
+ return [pct(change*100),values[cat],cat===districts[i].call?'符合判断':'未达原判断']
+}
+function score(){let r=result(selected);$('zone-result').textContent=r?r.join('　'):'三个月数据齐全后判定。'}
+function focusArea(i){
+ selected=i;$('zone-select').value=i;let d=districts[i],[cat,place,pro,risk,update]=forecasts[i];
+ $('zone-call').textContent=values[cat]+' · '+labels[cat];
+ const facts=[['2025 常住人口',num(d.pop[7])+' 万'],['2025 GDP 增速',pct(d.gdp)],['战新占 GDP',num(d.share,1)+'%'],['收入增长',pct(d.inc)],['秋季售价 / ㎡',d.price?num(d.price/10000,2)+' 万':'—'],['月租 / ㎡',d.rent?num(d.rent)+' 元':'—']];
+ $('zone-copy').innerHTML='<div class="rstat">'+facts.map(([l,v])=>'<div><small>'+l+'</small><b>'+v+'</b></div>').join('')+'</div><p class="zonehint">重点观察　'+place+'</p><div class="why"><div><b>判断依据</b><p>'+pro+'</p></div><div><b>需要警惕</b><p>'+risk+'</p></div></div><div class="band">'+update+'</div><small>片区为观察范围，预测仅按全区判定。售价和租金为 2026 年 9—11 月平台样本均值。 <a href="'+d.url+'">查看'+d.name+' 2025 年公报 ↗</a></small>';
+ grid('zone-past',['年度','人口 / 万','人口增量 / 万','商品住宅销售 / 万㎡'],d.vol.map((v,j)=>[2019+j,num(d.pop[j+1]),num(d.pop[j+1]-d.pop[j]),num(v)]));
+ if(d.price){
+ grid('zone-months',['月份','售价 / 元每㎡','租金 / 元每㎡月'],d.priceseries.map((v,j)=>[(j<3?'2025':'2026')+'.'+['09','10','11'][j%3],v.toLocaleString(),num(d.rentseries[j])]));
+ $('zone-form').innerHTML='<p>2026 年秋均值约 '+num(d.price,0)+' 元/㎡，横盘范围约 '+num(d.price*.95,0)+' 至 '+num(d.price*1.05,0)+' 元/㎡。</p><div class="d-flex">'+[9,10,11].map(m=>'<label>2030 年 '+m+' 月<input type="number" step="any" min="1"></label>').join('')+'</div>';
+ const inputs=Array.from($('zone-form').querySelectorAll('input'));inputs.forEach((el,j)=>{el.value=saved[i]?.[j]??'';el.oninput=()=>{saved[i]=inputs.map(x=>x.value&&x.validity.valid?x.valueAsNumber:null);try{localStorage.setItem(storageKey,JSON.stringify(saved))}catch{$('zone-info').textContent='本次未保存，请在关闭网页前导出。'}score()}});score()
+ }else{$('zone-months').textContent='无同口径租售数据。';$('zone-form').textContent='没有价格基准，不判定涨跌。';$('zone-result').textContent=''}
+ $('dz-price').value=d.price?Math.round(d.price):'';$('dz-inc').value=d.salary?num(d.salary*2/10000):'';pay();drawTable()
+}
+$('zone-select').onchange=e=>focusArea(+e.target.value);$('zone-sort').onchange=drawTable;$('zone-bars').onchange=bars;
+$('zone-table').onclick=e=>{let b=e.target.closest('[data-pick]');if(b){focusArea(+b.dataset.pick);$('zone-focus').scrollIntoView({block:'start'});$('zone-select').focus({preventScroll:true})}};
+$('zone-export').onclick=()=>{
+ const rows=[['区域','2026秋均价元每平','留档方向','2030年9月','10月','11月','累计涨跌','实际方向','复盘结果'],...districts.map(d=>[d.name,d.price,values[d.call],...(saved[d.i]??[null,null,null]),...(result(d.i)??['','','待核'])])];
+ let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF'+rows.map(row=>row.join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}));a.download='深圳分区复盘.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1200)
+};
+const groups=[
+[[0,10,11,12,13,14,18],['年份','新开工','竣工','销售','待售','待售折月','二手同比'],'均为商品住宅，面积单位万㎡。待售折月 = 年末待售面积 ÷ 当年销售面积 × 12，只作存量压力参考，不等同于预售库存去化周期。'],
+[[0,1,2,3,7,18],['年份','人口 / 万','人口增量 / 万','就业 / 万','研发全时当量 / 人年','二手同比'],'就业取全市年末人数。研发全时当量是研发工作量，不等于新增高薪岗位或实际研发人数。'],
+[[0,4,5,6,8,9,18],['年份','人均收入 / 元','收入同比','研发支出 / 亿元','战新增速','战新占比','二手同比'],'收入取居民人均可支配收入。研发支出按当年价格计，战新占比为战略性新兴产业增加值占 GDP 的比重。'],
+[[0,15,16,17,18],['年份','住户存款 / 亿元','住户贷款 / 亿元','贷款 ÷ 存款','二手同比'],'金融机构本外币住户贷款包含非房贷项目。该比例只比较余额，不能代替居民杠杆率或个人月供负担。']];
+function showStats(i){
+ const [keys,head,note]=groups[i];$('ev-text').textContent=note;
+ grid('ev-grid',head,annual.filter(r=>r[keys[1]]!==null).reverse().map(r=>keys.map(k=>r[k]==null?'—':[5,8,18].includes(k)?pct(r[k]):[9,17].includes(k)?num(r[k],1)+'%':[0,4,7].includes(k)?r[k]:num(r[k]))));
+ Array.from($('ev-switch').children).forEach((el,j)=>el.setAttribute('aria-pressed',i===j))
+}
+Array.from($('ev-switch').children).forEach((el,i)=>el.onclick=()=>showStats(i));showStats(0);focusArea(3);bars()
+})();
 </script></body></html>
